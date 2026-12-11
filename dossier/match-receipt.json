@@ -1,0 +1,3384 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6",
+  "handoff_bytes": 101348,
+  "handoff_sha256": "aa7804c8047614aab86fd426899f728f7d2bf3a7166aa94f021a7f04323e9500",
+  "checked_at": "2026-11-30T04:05:32.900166+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\all-five-disc-targets-and-bilateral-exits.json",
+      "bytes": 15212,
+      "sha256": "33a3eac603a0b38853a174e9e5c3d0e608fc41dc6d6fe30f9ff0a15b65b50f4f",
+      "claimed": "33a3eac603a0b38853a174e9e5c3d0e608fc41dc6d6fe30f9ff0a15b65b50f4f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\apposed.py",
+      "bytes": 5598,
+      "sha256": "ce1fbcf244273b8abe43b7d523ea4e96696549364f0389d7599030d35ff7d29f",
+      "claimed": "ce1fbcf244273b8abe43b7d523ea4e96696549364f0389d7599030d35ff7d29f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\apposed_measure.py",
+      "bytes": 8357,
+      "sha256": "bb4309ed28a6e6b9fd0375ac8ec59671343af1a83774ee8993cacba2266e38be",
+      "claimed": "bb4309ed28a6e6b9fd0375ac8ec59671343af1a83774ee8993cacba2266e38be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\assembly.py",
+      "bytes": 6177,
+      "sha256": "2035cfe189d7164e6710ac196a7804af5312b2150896ef0cd6633bdd1f07809a",
+      "claimed": "2035cfe189d7164e6710ac196a7804af5312b2150896ef0cd6633bdd1f07809a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\author.py",
+      "bytes": 3671,
+      "sha256": "7298ff98db2180f8c30e71ae65cd60afe4e862085e1f65e2cc2da7ef7ca8e333",
+      "claimed": "7298ff98db2180f8c30e71ae65cd60afe4e862085e1f65e2cc2da7ef7ca8e333"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canal.py",
+      "bytes": 1061,
+      "sha256": "ef3fc2607306ce53915f5631b69e7d8abbac891f0da5c17c136e288656cf36a5",
+      "claimed": "ef3fc2607306ce53915f5631b69e7d8abbac891f0da5c17c136e288656cf36a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\authorship.n3",
+      "bytes": 1065,
+      "sha256": "310c9f789a742e099c2be98ca6739cd5c389d4d09716af3948aa1eb8c9799886",
+      "claimed": "310c9f789a742e099c2be98ca6739cd5c389d4d09716af3948aa1eb8c9799886"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\compile-element.log",
+      "bytes": 834,
+      "sha256": "9e004b8bc9b7e77dc52c917da1adb5f73327a032927f26a008a5813e2f1647d5",
+      "claimed": "9e004b8bc9b7e77dc52c917da1adb5f73327a032927f26a008a5813e2f1647d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\compile-female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2.log",
+      "bytes": 1152,
+      "sha256": "d82c301b08a9bec65e49aa1e703852245a50d37df945ddf748c628285b44281c",
+      "claimed": "d82c301b08a9bec65e49aa1e703852245a50d37df945ddf748c628285b44281c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\element-exact-complete-graph-readback.log",
+      "bytes": 110572,
+      "sha256": "9a298b63217da379fb55dbecd3b9222559c29007ee8c0e1403e452532111d977",
+      "claimed": "9a298b63217da379fb55dbecd3b9222559c29007ee8c0e1403e452532111d977"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\element-rig-readback.log",
+      "bytes": 10442,
+      "sha256": "9893d7d782c3463fa08393e2133070152d66040d4f82ddb23ec4fc9dabfc521c",
+      "claimed": "9893d7d782c3463fa08393e2133070152d66040d4f82ddb23ec4fc9dabfc521c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\element.n3",
+      "bytes": 41487,
+      "sha256": "d04c40c56f4f706784890ef9d46ade5f7646109a45f88b1806e660da2b7bc4c0",
+      "claimed": "d04c40c56f4f706784890ef9d46ade5f7646109a45f88b1806e660da2b7bc4c0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\element.q42",
+      "bytes": 9728,
+      "sha256": "f3a74bd571ae5a69e7ce2478138dd70fb5e87eb1e1233e54e677db7468279f9c",
+      "claimed": "f3a74bd571ae5a69e7ce2478138dd70fb5e87eb1e1233e54e677db7468279f9c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\element.shacl.ttl",
+      "bytes": 1416,
+      "sha256": "91d1351463958e2b2db57fea34c1bbc73f95c4e7ade33c6769ce6bd3fdd4b8a1",
+      "claimed": "91d1351463958e2b2db57fea34c1bbc73f95c4e7ade33c6769ce6bd3fdd4b8a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\element.shex",
+      "bytes": 551,
+      "sha256": "a3f32beaa6be12f449ef5552f38cad36b0c328e713b856d8589f880028874f9a",
+      "claimed": "a3f32beaa6be12f449ef5552f38cad36b0c328e713b856d8589f880028874f9a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\apposed_pair-section-source.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539",
+      "claimed": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\apposed_pair.sdfb",
+      "bytes": 202816,
+      "sha256": "fbba23b98648828781e7b577cdaf9437d347b0d3f3845b88ab549094d11cbb5f",
+      "claimed": "fbba23b98648828781e7b577cdaf9437d347b0d3f3845b88ab549094d11cbb5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\base-bone-profiles.vibe",
+      "bytes": 344258,
+      "sha256": "0245253d836608f7d8e0179fa1d27ad80234048bb2e650e4ff8b2a95801c8f16",
+      "claimed": "0245253d836608f7d8e0179fa1d27ad80234048bb2e650e4ff8b2a95801c8f16"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\cortical-facets.vibe",
+      "bytes": 350609,
+      "sha256": "7dc819b16facf071677d0c735f546519245df8fd3db1dd3a195ec4e0318b9485",
+      "claimed": "7dc819b16facf071677d0c735f546519245df8fd3db1dd3a195ec4e0318b9485"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\definitive-cuts.vibe",
+      "bytes": 6153,
+      "sha256": "69d4335c4d92757448e0fddee84f74697c8d0c339bc255437df1a1191a92436d",
+      "claimed": "69d4335c4d92757448e0fddee84f74697c8d0c339bc255437df1a1191a92436d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\exact-apposed-regional-pair-cuts.vibe",
+      "bytes": 4409,
+      "sha256": "83405f12dc9b6bc18e39754b02116b6e23a2637207427e82dcfff7d0f71f3784",
+      "claimed": "83405f12dc9b6bc18e39754b02116b6e23a2637207427e82dcfff7d0f71f3784"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\exact-apposed-regional-pair.vibe",
+      "bytes": 245762,
+      "sha256": "4bd9b746e355d7aa111ccfa7d4280dae029f3ae3faa9d2c36ccef2bfb3717aa8",
+      "claimed": "4bd9b746e355d7aa111ccfa7d4280dae029f3ae3faa9d2c36ccef2bfb3717aa8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\full-lumbar.vibe",
+      "bytes": 1079902,
+      "sha256": "f2abfb8f67c277b0919cf900c82916225cc794748848493b1caa4df0ae3bc31d",
+      "claimed": "f2abfb8f67c277b0919cf900c82916225cc794748848493b1caa4df0ae3bc31d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\l1-l2-dissection.vibe",
+      "bytes": 133880,
+      "sha256": "c07586338a6ddbe6735136099a9219964c30ca68684562e103cf94a95622644b",
+      "claimed": "c07586338a6ddbe6735136099a9219964c30ca68684562e103cf94a95622644b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\l1-l2-optic.vibe",
+      "bytes": 1140578,
+      "sha256": "c7658ed92e2822c3606497733ae639a71b1cefc5bd76745c57fc537d09e856bb",
+      "claimed": "c7658ed92e2822c3606497733ae639a71b1cefc5bd76745c57fc537d09e856bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\l2-l3-dissection.vibe",
+      "bytes": 135597,
+      "sha256": "09dc410833887571d29e5163a3563bbeac215dc5747dcfa513519f3e838f31da",
+      "claimed": "09dc410833887571d29e5163a3563bbeac215dc5747dcfa513519f3e838f31da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\l2-l3-optic.vibe",
+      "bytes": 1141466,
+      "sha256": "2c6bb9d28e23bf8dcc74cc23be57348eeff925caa9b1e7dd343b9b8ec8ae9e55",
+      "claimed": "2c6bb9d28e23bf8dcc74cc23be57348eeff925caa9b1e7dd343b9b8ec8ae9e55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\l3-l4-dissection.vibe",
+      "bytes": 135704,
+      "sha256": "0568d5939e8fc47f1fee2c60899688fdd854c57358fc9e6d27f275348da3f37a",
+      "claimed": "0568d5939e8fc47f1fee2c60899688fdd854c57358fc9e6d27f275348da3f37a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\l3-l4-optic.vibe",
+      "bytes": 1141443,
+      "sha256": "5b5c2bcff2eb7331289d29d1b87a191747a90a23c1737ec2facddf9498149275",
+      "claimed": "5b5c2bcff2eb7331289d29d1b87a191747a90a23c1737ec2facddf9498149275"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\l4-l5-dissection.vibe",
+      "bytes": 135208,
+      "sha256": "09c4e05b1f64b56b0a174d627be2cca5f57d5993de35670a36769186a6e23f0b",
+      "claimed": "09c4e05b1f64b56b0a174d627be2cca5f57d5993de35670a36769186a6e23f0b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\l4-l5-optic.vibe",
+      "bytes": 1141244,
+      "sha256": "34780c8c6f86d047efa4053256c19b8af510f6795f3c4824b0412f73172cc9e8",
+      "claimed": "34780c8c6f86d047efa4053256c19b8af510f6795f3c4824b0412f73172cc9e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\l5-s1-dissection.vibe",
+      "bytes": 134645,
+      "sha256": "a040127b6add0cb82923e8e12e990ff1a8b483b597610dfcc60a72b099cc2ba5",
+      "claimed": "a040127b6add0cb82923e8e12e990ff1a8b483b597610dfcc60a72b099cc2ba5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\l5-s1-optic.vibe",
+      "bytes": 1141049,
+      "sha256": "f4fdcfe9c59a925ff0bab938c86ea76fbcab432bfab8fe3523218adf6775d27d",
+      "claimed": "f4fdcfe9c59a925ff0bab938c86ea76fbcab432bfab8fe3523218adf6775d27d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\regional-cuts.vibe",
+      "bytes": 1476,
+      "sha256": "9472038ae2d14b026a960df3dc9d4f7869fbeb1ab4444c6da79aac7c3adea03d",
+      "claimed": "9472038ae2d14b026a960df3dc9d4f7869fbeb1ab4444c6da79aac7c3adea03d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authoring\\regional-l3.vibe",
+      "bytes": 67415,
+      "sha256": "6df73edc8f837cab9044d39e3f41ff9e3995ce862e6c721cb6f6ec5ce074b27c",
+      "claimed": "6df73edc8f837cab9044d39e3f41ff9e3995ce862e6c721cb6f6ec5ce074b27c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\authorship.n3",
+      "bytes": 1065,
+      "sha256": "310c9f789a742e099c2be98ca6739cd5c389d4d09716af3948aa1eb8c9799886",
+      "claimed": "310c9f789a742e099c2be98ca6739cd5c389d4d09716af3948aa1eb8c9799886"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\controls\\axial-l3-vertebral-canal-and-lateral-recess.json",
+      "bytes": 1368,
+      "sha256": "141f1e67d7d3c9e5827b4bb53c3dd743bb9c6dcadefc65bae2ff33f2f7861590",
+      "claimed": "141f1e67d7d3c9e5827b4bb53c3dd743bb9c6dcadefc65bae2ff33f2f7861590"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\controls\\coronal-l1-l5-pedicles-and-facets.json",
+      "bytes": 1034,
+      "sha256": "8183c228d41b6b73cdcccb80095154c8865681bf9299a91c7918a1e85ca69072",
+      "claimed": "8183c228d41b6b73cdcccb80095154c8865681bf9299a91c7918a1e85ca69072"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\controls\\midsagittal-l1-l5-vertebrae-and-discs.json",
+      "bytes": 1368,
+      "sha256": "f4f684689bb1c02db8793054a42aa0fe067bc4709a548d48dc628943b08ec0f6",
+      "claimed": "f4f684689bb1c02db8793054a42aa0fe067bc4709a548d48dc628943b08ec0f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\element.n3",
+      "bytes": 41487,
+      "sha256": "d04c40c56f4f706784890ef9d46ade5f7646109a45f88b1806e660da2b7bc4c0",
+      "claimed": "d04c40c56f4f706784890ef9d46ade5f7646109a45f88b1806e660da2b7bc4c0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\element.q42",
+      "bytes": 9728,
+      "sha256": "f3a74bd571ae5a69e7ce2478138dd70fb5e87eb1e1233e54e677db7468279f9c",
+      "claimed": "f3a74bd571ae5a69e7ce2478138dd70fb5e87eb1e1233e54e677db7468279f9c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\element.shacl.ttl",
+      "bytes": 1416,
+      "sha256": "91d1351463958e2b2db57fea34c1bbc73f95c4e7ade33c6769ce6bd3fdd4b8a1",
+      "claimed": "91d1351463958e2b2db57fea34c1bbc73f95c4e7ade33c6769ce6bd3fdd4b8a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\element.shex",
+      "bytes": 551,
+      "sha256": "a3f32beaa6be12f449ef5552f38cad36b0c328e713b856d8589f880028874f9a",
+      "claimed": "a3f32beaa6be12f449ef5552f38cad36b0c328e713b856d8589f880028874f9a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2.10d",
+      "bytes": 905664,
+      "sha256": "5dc62a1f8304b1bcb7f261f23b6e4513462420c5d0eebf970ebb6ccd22cf91a6",
+      "claimed": "5dc62a1f8304b1bcb7f261f23b6e4513462420c5d0eebf970ebb6ccd22cf91a6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2.q42",
+      "bytes": 9728,
+      "sha256": "41895486d7e65c85a41e5863fc26f7929ec49d2f5709d03c833f02de3b7e4daf",
+      "claimed": "41895486d7e65c85a41e5863fc26f7929ec49d2f5709d03c833f02de3b7e4daf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2.sdfb",
+      "bytes": 366400,
+      "sha256": "598539b4dd133c34cd446e89e67a85e70360ee1ce397a54d1c4d86780313806d",
+      "claimed": "598539b4dd133c34cd446e89e67a85e70360ee1ce397a54d1c4d86780313806d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\foramen-section-source.10d",
+      "bytes": 289920,
+      "sha256": "97a8686e586cebd0ae6e58a528b931c7d6e1a1a64e56b39186aed766a97c484e",
+      "claimed": "97a8686e586cebd0ae6e58a528b931c7d6e1a1a64e56b39186aed766a97c484e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\foramen.sdfb",
+      "bytes": 202816,
+      "sha256": "da846b82ce8f27cec314df1201acebf61047cb9a80c7d6831f08c77fb566fd5e",
+      "claimed": "da846b82ce8f27cec314df1201acebf61047cb9a80c7d6831f08c77fb566fd5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l1-l2-enucleated-section-source.10d",
+      "bytes": 258752,
+      "sha256": "825f1f4ec2376b0738b4ec7427362945dcb45beb566fb15442555cd6f041b7d4",
+      "claimed": "825f1f4ec2376b0738b4ec7427362945dcb45beb566fb15442555cd6f041b7d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l1-l2-enucleated.sdfb",
+      "bytes": 217792,
+      "sha256": "373e64d42276398f49acf7d2f954a93200decf2686611b0d0eafdc4cde1c2537",
+      "claimed": "373e64d42276398f49acf7d2f954a93200decf2686611b0d0eafdc4cde1c2537"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l1-l2-intact-section-source.10d",
+      "bytes": 240320,
+      "sha256": "c46115b50bd2b341bb9869a0323778c527254bc38a67c16164950527e5f0e3a7",
+      "claimed": "c46115b50bd2b341bb9869a0323778c527254bc38a67c16164950527e5f0e3a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l1-l2-intact.sdfb",
+      "bytes": 217792,
+      "sha256": "61fa6c716da9c73e2a4190526bbec8b768ad2487c74c7e042b1d629d58c36154",
+      "claimed": "61fa6c716da9c73e2a4190526bbec8b768ad2487c74c7e042b1d629d58c36154"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l1-l2-whole-with-local-intact-optic.10d",
+      "bytes": 747200,
+      "sha256": "f33d776dfc7853ca1d0cc158fe0e4aa3225e69a4f5483a93f4da7d9101d2d510",
+      "claimed": "f33d776dfc7853ca1d0cc158fe0e4aa3225e69a4f5483a93f4da7d9101d2d510"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l1-l2-whole-with-local-intact-optic.sdfb",
+      "bytes": 217792,
+      "sha256": "61fa6c716da9c73e2a4190526bbec8b768ad2487c74c7e042b1d629d58c36154",
+      "claimed": "61fa6c716da9c73e2a4190526bbec8b768ad2487c74c7e042b1d629d58c36154"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l2-l3-enucleated-section-source.10d",
+      "bytes": 285248,
+      "sha256": "2e02fc29f148933b2b5039bf170637a4795a3fd23635778543eab91243b9d852",
+      "claimed": "2e02fc29f148933b2b5039bf170637a4795a3fd23635778543eab91243b9d852"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l2-l3-enucleated.sdfb",
+      "bytes": 244288,
+      "sha256": "7c58e27a3fbcde2ebf647f4246160728c95c7672afcbb693f91097537775c8e9",
+      "claimed": "7c58e27a3fbcde2ebf647f4246160728c95c7672afcbb693f91097537775c8e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l2-l3-intact-section-source.10d",
+      "bytes": 266816,
+      "sha256": "a70b00a86ab7b883bcd76c523c11bbade2136223206345ff1224a50c65d5f07a",
+      "claimed": "a70b00a86ab7b883bcd76c523c11bbade2136223206345ff1224a50c65d5f07a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l2-l3-intact.sdfb",
+      "bytes": 244288,
+      "sha256": "3e80fa9143e7277947fb60d439e5832a405908285150a0ad1eae5efdf580dfbd",
+      "claimed": "3e80fa9143e7277947fb60d439e5832a405908285150a0ad1eae5efdf580dfbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l2-l3-whole-with-local-intact-optic.10d",
+      "bytes": 773696,
+      "sha256": "ddb72a16ca2101d243a09dfeea79739af343ae676d30b7d8dbe605c7ee172689",
+      "claimed": "ddb72a16ca2101d243a09dfeea79739af343ae676d30b7d8dbe605c7ee172689"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l2-l3-whole-with-local-intact-optic.sdfb",
+      "bytes": 244288,
+      "sha256": "3e80fa9143e7277947fb60d439e5832a405908285150a0ad1eae5efdf580dfbd",
+      "claimed": "3e80fa9143e7277947fb60d439e5832a405908285150a0ad1eae5efdf580dfbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l2-section-source.10d",
+      "bytes": 240448,
+      "sha256": "4c70f0d7b67066e202744662494f4d20f943a547565a1df8638d675a4171acd0",
+      "claimed": "4c70f0d7b67066e202744662494f4d20f943a547565a1df8638d675a4171acd0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l2.sdfb",
+      "bytes": 201664,
+      "sha256": "461925d8a945ddd930f35152863bf55e28b28855bf7d4038f6fb3df7fd6c6169",
+      "claimed": "461925d8a945ddd930f35152863bf55e28b28855bf7d4038f6fb3df7fd6c6169"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l3-l4-enucleated-section-source.10d",
+      "bytes": 281792,
+      "sha256": "6fdb7f1610ec4f2d3aa22c9045afb0e5f699112b3691fd4275e5bb1fe8023929",
+      "claimed": "6fdb7f1610ec4f2d3aa22c9045afb0e5f699112b3691fd4275e5bb1fe8023929"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l3-l4-enucleated.sdfb",
+      "bytes": 240832,
+      "sha256": "f8ab22a92af516c1f1ce2a7ffec148bd0f12bf152631bfd6dbff40d2ee641e40",
+      "claimed": "f8ab22a92af516c1f1ce2a7ffec148bd0f12bf152631bfd6dbff40d2ee641e40"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l3-l4-intact-section-source.10d",
+      "bytes": 263360,
+      "sha256": "f0e719e7a4a5a505687b033c51db339ece63e04b21cf330c4a85e7c55c0e43da",
+      "claimed": "f0e719e7a4a5a505687b033c51db339ece63e04b21cf330c4a85e7c55c0e43da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l3-l4-intact.sdfb",
+      "bytes": 240832,
+      "sha256": "42846518155f648aff29459fa0b3251d25ff5efd4c0791f9e9526618082d74de",
+      "claimed": "42846518155f648aff29459fa0b3251d25ff5efd4c0791f9e9526618082d74de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l3-l4-whole-with-local-intact-optic.10d",
+      "bytes": 770240,
+      "sha256": "e0927c94ca99d4f699ae231338851c93cba4610f97c5de02fcf847fcc58b7c2c",
+      "claimed": "e0927c94ca99d4f699ae231338851c93cba4610f97c5de02fcf847fcc58b7c2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l3-l4-whole-with-local-intact-optic.sdfb",
+      "bytes": 240832,
+      "sha256": "42846518155f648aff29459fa0b3251d25ff5efd4c0791f9e9526618082d74de",
+      "claimed": "42846518155f648aff29459fa0b3251d25ff5efd4c0791f9e9526618082d74de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l3-section-source.10d",
+      "bytes": 238720,
+      "sha256": "d8427216ebc3c80eb045973dc1375ce097567418cae39cb5dafe613989584903",
+      "claimed": "d8427216ebc3c80eb045973dc1375ce097567418cae39cb5dafe613989584903"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l3.sdfb",
+      "bytes": 199360,
+      "sha256": "4be16b4aa6471da22de0e7513a57d9d2f2aacaa2b7a9964e0b1fa8ed522951d2",
+      "claimed": "4be16b4aa6471da22de0e7513a57d9d2f2aacaa2b7a9964e0b1fa8ed522951d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l4-l5-enucleated-section-source.10d",
+      "bytes": 266816,
+      "sha256": "3e966d3fe8e323f3b692c05e21056a3189f11d5b4a70afbd8c18e05f552a3bd1",
+      "claimed": "3e966d3fe8e323f3b692c05e21056a3189f11d5b4a70afbd8c18e05f552a3bd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l4-l5-enucleated.sdfb",
+      "bytes": 225856,
+      "sha256": "313cf8e961d110f3517a1faf6f05f828b820bbd60b62150aaf78ff2b288c9a7f",
+      "claimed": "313cf8e961d110f3517a1faf6f05f828b820bbd60b62150aaf78ff2b288c9a7f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l4-l5-intact-section-source.10d",
+      "bytes": 248384,
+      "sha256": "d501d699e085f8f1e6cd71c9827484a2142be98c0844eed251477abdcca21a41",
+      "claimed": "d501d699e085f8f1e6cd71c9827484a2142be98c0844eed251477abdcca21a41"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l4-l5-intact.sdfb",
+      "bytes": 225856,
+      "sha256": "9e5c7ce0b6684ca80b7347b7aafdd97eebf9b776569368ed87218a90ef3a6aaa",
+      "claimed": "9e5c7ce0b6684ca80b7347b7aafdd97eebf9b776569368ed87218a90ef3a6aaa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l4-l5-whole-with-local-intact-optic.10d",
+      "bytes": 755264,
+      "sha256": "2a7db918917944b10b15ad139e882f87711736c5f2fbd032169d1eac8b40594f",
+      "claimed": "2a7db918917944b10b15ad139e882f87711736c5f2fbd032169d1eac8b40594f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l4-l5-whole-with-local-intact-optic.sdfb",
+      "bytes": 225856,
+      "sha256": "9e5c7ce0b6684ca80b7347b7aafdd97eebf9b776569368ed87218a90ef3a6aaa",
+      "claimed": "9e5c7ce0b6684ca80b7347b7aafdd97eebf9b776569368ed87218a90ef3a6aaa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l5-s1-enucleated-section-source.10d",
+      "bytes": 259904,
+      "sha256": "825116534f514919b1c2a194f79902fc4ca2b16d0aa7e1a926fd6b93b94a21a4",
+      "claimed": "825116534f514919b1c2a194f79902fc4ca2b16d0aa7e1a926fd6b93b94a21a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l5-s1-enucleated.sdfb",
+      "bytes": 218944,
+      "sha256": "ef79291ad0fa22f9131a4da01e8b4eb207e9cb652ec2a14d1cfc16778f37767d",
+      "claimed": "ef79291ad0fa22f9131a4da01e8b4eb207e9cb652ec2a14d1cfc16778f37767d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l5-s1-intact-section-source.10d",
+      "bytes": 241472,
+      "sha256": "62a79e567d5c1ef13fa8dab2005236f9fdafa926a3d0944f5103fa03164fbf76",
+      "claimed": "62a79e567d5c1ef13fa8dab2005236f9fdafa926a3d0944f5103fa03164fbf76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l5-s1-intact.sdfb",
+      "bytes": 218944,
+      "sha256": "7a1756933f689b6516a7b41040d96c66740b841e3c4bea3f8aba164544bd6605",
+      "claimed": "7a1756933f689b6516a7b41040d96c66740b841e3c4bea3f8aba164544bd6605"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l5-s1-whole-with-local-intact-optic.10d",
+      "bytes": 748352,
+      "sha256": "b549dae512f48621cd5ec1c05691f86bbe07c3b03b7909e979675cadcb2aca9f",
+      "claimed": "b549dae512f48621cd5ec1c05691f86bbe07c3b03b7909e979675cadcb2aca9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\l5-s1-whole-with-local-intact-optic.sdfb",
+      "bytes": 218944,
+      "sha256": "7a1756933f689b6516a7b41040d96c66740b841e3c4bea3f8aba164544bd6605",
+      "claimed": "7a1756933f689b6516a7b41040d96c66740b841e3c4bea3f8aba164544bd6605"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 603,
+      "sha256": "ba90710ca257fe59d9dc7d357446bb6985c82966d8ff3d156fbe6d532880803d",
+      "claimed": "ba90710ca257fe59d9dc7d357446bb6985c82966d8ff3d156fbe6d532880803d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\native-model-validation.json",
+      "bytes": 6865,
+      "sha256": "db498b58a375c0d438d5c30f448a470222ca7055794f97ab8a077c49144020f4",
+      "claimed": "db498b58a375c0d438d5c30f448a470222ca7055794f97ab8a077c49144020f4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\native-rig-q42-parity.json",
+      "bytes": 9863,
+      "sha256": "789a176e052e869ed34ea1437d2745a081e57b0e936f33695324d6bf28104560",
+      "claimed": "789a176e052e869ed34ea1437d2745a081e57b0e936f33695324d6bf28104560"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\ontology-verification.json",
+      "bytes": 28929,
+      "sha256": "0e744d3b44e1b8bdf9e4b8422d48d00c1b09f0f85a6632c9dced6af8d25d4910",
+      "claimed": "0e744d3b44e1b8bdf9e4b8422d48d00c1b09f0f85a6632c9dced6af8d25d4910"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\registered-apposed-pair\\capsule_left.10d",
+      "bytes": 9088,
+      "sha256": "9580992c80d8486795b17caf3542d272b07f5787999722d60e261108bb0b6904",
+      "claimed": "9580992c80d8486795b17caf3542d272b07f5787999722d60e261108bb0b6904"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\registered-apposed-pair\\capsule_right.10d",
+      "bytes": 9088,
+      "sha256": "165231424a13d053f22aa239519bff18b818bf3bf31500a37b34102e70efe856",
+      "claimed": "165231424a13d053f22aa239519bff18b818bf3bf31500a37b34102e70efe856"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\registered-apposed-pair\\intact_l2_l3_disc.10d",
+      "bytes": 21504,
+      "sha256": "5136e1af0ea28c01849a3be1da69d244afe735838d36a032fd5b917829de56b6",
+      "claimed": "5136e1af0ea28c01849a3be1da69d244afe735838d36a032fd5b917829de56b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\registered-bones\\l1-registered-native-vertebra.10d",
+      "bytes": 37760,
+      "sha256": "2d8d76d2a639a66c8d89f1410d88edc284c4c76039d81023d16e5ab8b624ef2b",
+      "claimed": "2d8d76d2a639a66c8d89f1410d88edc284c4c76039d81023d16e5ab8b624ef2b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\registered-bones\\l2.10d",
+      "bytes": 37760,
+      "sha256": "7e357e401d24f7b558559b8914cfa696274f57d90547b825bf7017c037789470",
+      "claimed": "7e357e401d24f7b558559b8914cfa696274f57d90547b825bf7017c037789470"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\registered-bones\\l3.10d",
+      "bytes": 38272,
+      "sha256": "fe867583b74a447b01057303deb276cf795b0b56372405c56395260a2baf7755",
+      "claimed": "fe867583b74a447b01057303deb276cf795b0b56372405c56395260a2baf7755"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\registered-bones\\l4-registered-native-vertebra.10d",
+      "bytes": 39104,
+      "sha256": "9b54d1195ee3d68576310e085cce17ae027f102cf1b8dd4ab7f3e84ff068b836",
+      "claimed": "9b54d1195ee3d68576310e085cce17ae027f102cf1b8dd4ab7f3e84ff068b836"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\registered-bones\\l5-registered-native-vertebra.10d",
+      "bytes": 40192,
+      "sha256": "30a29b64ef95f6da1839eaf0c6b49a6dd64ef6d4c92a6d1a64e05ba46e8e0b8c",
+      "claimed": "30a29b64ef95f6da1839eaf0c6b49a6dd64ef6d4c92a6d1a64e05ba46e8e0b8c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\registered-bones\\s1-registered-native-vertebra.10d",
+      "bytes": 18752,
+      "sha256": "346d8c0801730f7f2bed2dda8c864d31079d9fe84a61f9d0f3bead781d15b8fe",
+      "claimed": "346d8c0801730f7f2bed2dda8c864d31079d9fe84a61f9d0f3bead781d15b8fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\registered-filling-tissue\\l1-l2-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "308a47eba530dc3c94fa13d94463ca0f000ecfa6b662b2f5ff19da81e0429541",
+      "claimed": "308a47eba530dc3c94fa13d94463ca0f000ecfa6b662b2f5ff19da81e0429541"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\registered-filling-tissue\\l2-l3-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "d4c4ac9e22667f96d4146e8075aee7e780f233a62afde14f740dae0e7a5f4c5a",
+      "claimed": "d4c4ac9e22667f96d4146e8075aee7e780f233a62afde14f740dae0e7a5f4c5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\registered-filling-tissue\\l3-l4-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "39798a19a7ceaef69b6e62ec3b0911d07e52eb3dee9009adcdf0e0d2155f3f89",
+      "claimed": "39798a19a7ceaef69b6e62ec3b0911d07e52eb3dee9009adcdf0e0d2155f3f89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\registered-filling-tissue\\l4-l5-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "179c4850faa830658dd6674f5cafba2fc70f949d4b1b344af8fdab642b94e4a1",
+      "claimed": "179c4850faa830658dd6674f5cafba2fc70f949d4b1b344af8fdab642b94e4a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\registered-filling-tissue\\l5-s1-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "c3ec5d19eb821d9fb877a694c8188f39e06247f7996043e0c344732a79acf431",
+      "claimed": "c3ec5d19eb821d9fb877a694c8188f39e06247f7996043e0c344732a79acf431"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\axial-l2-registered-vertebral-canal.json",
+      "bytes": 1369,
+      "sha256": "824987b3918cc0cf009b305512dc41da5e605ce65a88675d4c4f6701f7166bac",
+      "claimed": "824987b3918cc0cf009b305512dc41da5e605ce65a88675d4c4f6701f7166bac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\axial-l3-isolated-vertebral-canal.json",
+      "bytes": 1377,
+      "sha256": "a373b786a0997097641fbb6cf94b680e39712becde97199354f2b7ce657ed1a4",
+      "claimed": "a373b786a0997097641fbb6cf94b680e39712becde97199354f2b7ce657ed1a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l1-l2-registered-intact-optic-tissue.json",
+      "bytes": 1047,
+      "sha256": "0183bcfd85e7e75518db443bf4d2ae537d5bac1dbbe0de3649c45a8e11a865ff",
+      "claimed": "0183bcfd85e7e75518db443bf4d2ae537d5bac1dbbe0de3649c45a8e11a865ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l1-l2-registered-intact-tissue.json",
+      "bytes": 1047,
+      "sha256": "862814e960c9a01a96a20ef4f34bc8eab5d7f14a6c9602501637105b9dcf0c3b",
+      "claimed": "862814e960c9a01a96a20ef4f34bc8eab5d7f14a6c9602501637105b9dcf0c3b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l1-l2-registered-nucleus-teaching-dissection.json",
+      "bytes": 1392,
+      "sha256": "8c8302d1e5de46d8ab27246d77192117a0f01ce9b2460a5b1e76782f778afc52",
+      "claimed": "8c8302d1e5de46d8ab27246d77192117a0f01ce9b2460a5b1e76782f778afc52"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l2-l3-left-x-cut-2.json",
+      "bytes": 1375,
+      "sha256": "3a99406f87edb96d3778f5166118c8f78133d037e243feb6d9b98b0093844ec6",
+      "claimed": "3a99406f87edb96d3778f5166118c8f78133d037e243feb6d9b98b0093844ec6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l2-l3-registered-intact-optic-tissue.json",
+      "bytes": 1048,
+      "sha256": "7fa3ddea3e71e9268e80a84c6de5fd47fa3c06bf610769ec0c32e11bef7c9874",
+      "claimed": "7fa3ddea3e71e9268e80a84c6de5fd47fa3c06bf610769ec0c32e11bef7c9874"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l2-l3-registered-intact-tissue.json",
+      "bytes": 1048,
+      "sha256": "9cf12523cdd9256d95fbd03458315d02bd2fc9afb70da41d8add0a4d1c73f464",
+      "claimed": "9cf12523cdd9256d95fbd03458315d02bd2fc9afb70da41d8add0a4d1c73f464"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l2-l3-registered-nucleus-teaching-dissection.json",
+      "bytes": 1393,
+      "sha256": "f4e4410c37e5172f48ad800118031aba149679e16fa43b78959f76321a87eadd",
+      "claimed": "f4e4410c37e5172f48ad800118031aba149679e16fa43b78959f76321a87eadd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l2-l3-right-x-cut-3.json",
+      "bytes": 1379,
+      "sha256": "c14b3b7847bee9a227d499e9b82955a3dc9758ab1e7ad626e52b2f54c8fcf945",
+      "claimed": "c14b3b7847bee9a227d499e9b82955a3dc9758ab1e7ad626e52b2f54c8fcf945"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l3-l4-registered-intact-optic-tissue.json",
+      "bytes": 1048,
+      "sha256": "e66b3e3fd7584517938353526ca379132d9039e8d0f925aee0f205f73ea9d30b",
+      "claimed": "e66b3e3fd7584517938353526ca379132d9039e8d0f925aee0f205f73ea9d30b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l3-l4-registered-intact-tissue.json",
+      "bytes": 1048,
+      "sha256": "9b24d5d48e1d68bc5369d80c83c35252e65d54fe5710ed49ef5014d6f036e88b",
+      "claimed": "9b24d5d48e1d68bc5369d80c83c35252e65d54fe5710ed49ef5014d6f036e88b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l3-l4-registered-nucleus-teaching-dissection.json",
+      "bytes": 1392,
+      "sha256": "6b3bd77b0ec85718fa6aa82132b7a5c6141322c70b590107d45b64f823e9b211",
+      "claimed": "6b3bd77b0ec85718fa6aa82132b7a5c6141322c70b590107d45b64f823e9b211"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l4-l5-registered-intact-optic-tissue.json",
+      "bytes": 1048,
+      "sha256": "88b060e4f19307a0908e6c32d3a96110118d8f2b8f42c8405c6e9ba79449a3e5",
+      "claimed": "88b060e4f19307a0908e6c32d3a96110118d8f2b8f42c8405c6e9ba79449a3e5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l4-l5-registered-intact-tissue.json",
+      "bytes": 1048,
+      "sha256": "dab9ddfe68710e7dc7f6ea739ccbb6ef136476e110f0d689f38e967c1daaa4ff",
+      "claimed": "dab9ddfe68710e7dc7f6ea739ccbb6ef136476e110f0d689f38e967c1daaa4ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l4-l5-registered-nucleus-teaching-dissection.json",
+      "bytes": 1392,
+      "sha256": "3c2074b00dc06c3057666ee12c6653676c7fa29e7da91aea5eeb5a4f447ead4c",
+      "claimed": "3c2074b00dc06c3057666ee12c6653676c7fa29e7da91aea5eeb5a4f447ead4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l5-s1-registered-intact-optic-tissue.json",
+      "bytes": 1046,
+      "sha256": "c0a38806d29c549b723a5e87be30d33a50beab813f3beb7ee96e554e8739793a",
+      "claimed": "c0a38806d29c549b723a5e87be30d33a50beab813f3beb7ee96e554e8739793a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l5-s1-registered-intact-tissue.json",
+      "bytes": 1046,
+      "sha256": "f8a26cd699e9a6d28de4e3b8f0c750c9863552fadff8c91662e7efa3f6723754",
+      "claimed": "f8a26cd699e9a6d28de4e3b8f0c750c9863552fadff8c91662e7efa3f6723754"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\l5-s1-registered-nucleus-teaching-dissection.json",
+      "bytes": 1391,
+      "sha256": "98cd609b5f7197319997ff81800ec6a6e96fcdc48cf652ce8188cbf55137adf9",
+      "claimed": "98cd609b5f7197319997ff81800ec6a6e96fcdc48cf652ce8188cbf55137adf9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\parasagittal-left-l2-l3-natural-foraminal-exit.json",
+      "bytes": 1032,
+      "sha256": "28d5c37e9304a813615ec8f149a338ffc96f3bd28845aaa34f546b6b4c4ad392",
+      "claimed": "28d5c37e9304a813615ec8f149a338ffc96f3bd28845aaa34f546b6b4c4ad392"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\sections\\parasagittal-right-l2-l3-natural-foraminal-exit.json",
+      "bytes": 1036,
+      "sha256": "f8b463b4d5e37d58e5a69d361abbddb1e5bae7c61d163b65266960b0d1c07d36",
+      "claimed": "f8b463b4d5e37d58e5a69d361abbddb1e5bae7c61d163b65266960b0d1c07d36"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\species.md",
+      "bytes": 905,
+      "sha256": "a1612f6b2ba8bc9ac566ebacdf9d1fc5a0e82e34e7e6365711604cd5537df9e0",
+      "claimed": "a1612f6b2ba8bc9ac566ebacdf9d1fc5a0e82e34e7e6365711604cd5537df9e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\supplementary\\axial-l3-osseous-arch-display.10d",
+      "bytes": 210496,
+      "sha256": "829d4e29b3fbf2e7737962cde3d0de5dc2206a8636d3394945fd13210570451d",
+      "claimed": "829d4e29b3fbf2e7737962cde3d0de5dc2206a8636d3394945fd13210570451d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\supplementary\\coronal-pedicle-and-facet-registration.10d",
+      "bytes": 124736,
+      "sha256": "0d3e9cef4031937978369108790a321ab82c3b749587bda7cd1ebc18969a51e7",
+      "claimed": "0d3e9cef4031937978369108790a321ab82c3b749587bda7cd1ebc18969a51e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\supplementary\\midsagittal-five-disc-registration.10d",
+      "bytes": 222400,
+      "sha256": "728e905eed37f893c5780628f546e3c35ef19a9c65871a28aca11de8070b0b82",
+      "claimed": "728e905eed37f893c5780628f546e3c35ef19a9c65871a28aca11de8070b0b82"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\supplementary\\native-display-apposed\\axial-l3-osseous-arch-display\\front-view-assumed.png",
+      "bytes": 378021,
+      "sha256": "af606f65e6f701943c889f0e68e31be3e4bdbe8a71ee9fbc1b42703d5078b38d",
+      "claimed": "af606f65e6f701943c889f0e68e31be3e4bdbe8a71ee9fbc1b42703d5078b38d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\supplementary\\native-display-apposed\\axial-l3-osseous-arch-display\\side-view-assumed.png",
+      "bytes": 427518,
+      "sha256": "1027340e797edd22175a5e7bbaf8961b6f715713be14b480114b474f0f25b4a4",
+      "claimed": "1027340e797edd22175a5e7bbaf8961b6f715713be14b480114b474f0f25b4a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\supplementary\\native-display-apposed\\axial-l3-osseous-arch-display\\three-quarter-view-assumed.png",
+      "bytes": 495312,
+      "sha256": "5ee7ea12348318e30992e0198160e5b96a7ae23306eeda00465150b14c4c25fb",
+      "claimed": "5ee7ea12348318e30992e0198160e5b96a7ae23306eeda00465150b14c4c25fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\supplementary\\native-display-apposed\\coronal-pedicle-and-facet-registration\\front-view-assumed.png",
+      "bytes": 314001,
+      "sha256": "c185c9364d2bccd51d81587ac8a5034aad23ae1283366ac66ac67a63bcfd1dc7",
+      "claimed": "c185c9364d2bccd51d81587ac8a5034aad23ae1283366ac66ac67a63bcfd1dc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\supplementary\\native-display-apposed\\coronal-pedicle-and-facet-registration\\side-view-assumed.png",
+      "bytes": 236499,
+      "sha256": "b2461c5ab3da4e7d9bd2b47e683f138b6a3e1517fadb3f0eff53fba203ed29b0",
+      "claimed": "b2461c5ab3da4e7d9bd2b47e683f138b6a3e1517fadb3f0eff53fba203ed29b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\supplementary\\native-display-apposed\\coronal-pedicle-and-facet-registration\\three-quarter-view-assumed.png",
+      "bytes": 321212,
+      "sha256": "cf5932bead085eaad469578f1bea0447eab81eefbddcd44482f58d6eb4506b7f",
+      "claimed": "cf5932bead085eaad469578f1bea0447eab81eefbddcd44482f58d6eb4506b7f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\supplementary\\native-display-apposed\\midsagittal-five-disc-registration\\front-view-assumed.png",
+      "bytes": 250891,
+      "sha256": "7f7559db708f7cf1dd31e07108fb84ea8bc250d5a9d24b89c7dc2b99ad507881",
+      "claimed": "7f7559db708f7cf1dd31e07108fb84ea8bc250d5a9d24b89c7dc2b99ad507881"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\supplementary\\native-display-apposed\\midsagittal-five-disc-registration\\side-view-assumed.png",
+      "bytes": 282026,
+      "sha256": "12ad7c831d9e6780a9c9e2f5af5cbdde23febc3100a0ee651e5ff99f84f6c936",
+      "claimed": "12ad7c831d9e6780a9c9e2f5af5cbdde23febc3100a0ee651e5ff99f84f6c936"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\supplementary\\native-display-apposed\\midsagittal-five-disc-registration\\three-quarter-view-assumed.png",
+      "bytes": 298348,
+      "sha256": "e4897f11de293f61fe12721718ccf3fa415563fff5a3954b56646407faf9d916",
+      "claimed": "e4897f11de293f61fe12721718ccf3fa415563fff5a3954b56646407faf9d916"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\all-five-disc-targets-and-bilateral-exits.json",
+      "bytes": 15212,
+      "sha256": "33a3eac603a0b38853a174e9e5c3d0e608fc41dc6d6fe30f9ff0a15b65b50f4f",
+      "claimed": "33a3eac603a0b38853a174e9e5c3d0e608fc41dc6d6fe30f9ff0a15b65b50f4f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\apposed.py",
+      "bytes": 5598,
+      "sha256": "ce1fbcf244273b8abe43b7d523ea4e96696549364f0389d7599030d35ff7d29f",
+      "claimed": "ce1fbcf244273b8abe43b7d523ea4e96696549364f0389d7599030d35ff7d29f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\apposed_measure.py",
+      "bytes": 8357,
+      "sha256": "bb4309ed28a6e6b9fd0375ac8ec59671343af1a83774ee8993cacba2266e38be",
+      "claimed": "bb4309ed28a6e6b9fd0375ac8ec59671343af1a83774ee8993cacba2266e38be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\assembly.py",
+      "bytes": 6177,
+      "sha256": "2035cfe189d7164e6710ac196a7804af5312b2150896ef0cd6633bdd1f07809a",
+      "claimed": "2035cfe189d7164e6710ac196a7804af5312b2150896ef0cd6633bdd1f07809a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\author.py",
+      "bytes": 3671,
+      "sha256": "7298ff98db2180f8c30e71ae65cd60afe4e862085e1f65e2cc2da7ef7ca8e333",
+      "claimed": "7298ff98db2180f8c30e71ae65cd60afe4e862085e1f65e2cc2da7ef7ca8e333"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\canal.py",
+      "bytes": 1061,
+      "sha256": "ef3fc2607306ce53915f5631b69e7d8abbac891f0da5c17c136e288656cf36a5",
+      "claimed": "ef3fc2607306ce53915f5631b69e7d8abbac891f0da5c17c136e288656cf36a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\classify_contacts.py",
+      "bytes": 3598,
+      "sha256": "8fd20a082a998e17c6888bd7c680e54e6524a67c07b3a00712ec8a0fa2543461",
+      "claimed": "8fd20a082a998e17c6888bd7c680e54e6524a67c07b3a00712ec8a0fa2543461"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\contact_margins.py",
+      "bytes": 3352,
+      "sha256": "e2647b0f9a33d3b416101d77fae4487344efca460fd9a00217db4cf10e3e4fe3",
+      "claimed": "e2647b0f9a33d3b416101d77fae4487344efca460fd9a00217db4cf10e3e4fe3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\discs.py",
+      "bytes": 3335,
+      "sha256": "03d3ee690d7449d266a7cd2f0c1f886481b17b8851b485f79f3108a4e4b4e3ba",
+      "claimed": "03d3ee690d7449d266a7cd2f0c1f886481b17b8851b485f79f3108a4e4b4e3ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\display.py",
+      "bytes": 1453,
+      "sha256": "25fdf00bd84ffa33f6b4b7133109d525b4f66419c0ecb1cd68360058b276165e",
+      "claimed": "25fdf00bd84ffa33f6b4b7133109d525b4f66419c0ecb1cd68360058b276165e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\facets.py",
+      "bytes": 2983,
+      "sha256": "731897096a41630a5d05310d88e8446f9735349ad43ff7ca56a6aca35bb1fdb6",
+      "claimed": "731897096a41630a5d05310d88e8446f9735349ad43ff7ca56a6aca35bb1fdb6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\fitted-foramen-physical-plane-sweep.json",
+      "bytes": 44972,
+      "sha256": "9775c526dbfc8740b34318b5bee9636d62402520cc3dc2c4c64f121009b9a954",
+      "claimed": "9775c526dbfc8740b34318b5bee9636d62402520cc3dc2c4c64f121009b9a954"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\foramen_boundary.py",
+      "bytes": 6138,
+      "sha256": "e93811857dc53cc6ce404a2b9aa3502851e0a5bffcd815d96ae1198af704f68d",
+      "claimed": "e93811857dc53cc6ce404a2b9aa3502851e0a5bffcd815d96ae1198af704f68d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\foramen_planes.py",
+      "bytes": 1898,
+      "sha256": "b352ecb25f2aa25ae61be134a80ccf51f66831784441a92efb29c5d860c6f73b",
+      "claimed": "b352ecb25f2aa25ae61be134a80ccf51f66831784441a92efb29c5d860c6f73b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\geometry_check.py",
+      "bytes": 5321,
+      "sha256": "1dcdb1fe6e6c3b5dfd080f79cea075b560e4d4e7d375314900034eafd1f09b50",
+      "claimed": "1dcdb1fe6e6c3b5dfd080f79cea075b560e4d4e7d375314900034eafd1f09b50"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\l1-l2-occupied-disc-interface-receipt.json",
+      "bytes": 6160,
+      "sha256": "4783f0331e813106b2f5ffb782db391e09db0c11898c720e5bf99c6cc5fba34d",
+      "claimed": "4783f0331e813106b2f5ffb782db391e09db0c11898c720e5bf99c6cc5fba34d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\l2-l3-occupied-disc-interface-receipt.json",
+      "bytes": 6204,
+      "sha256": "809838aeff88b3ff59b830b83462ceb5ef2cec1538a6daa5a724f69e38321c34",
+      "claimed": "809838aeff88b3ff59b830b83462ceb5ef2cec1538a6daa5a724f69e38321c34"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\l3-l4-occupied-disc-interface-receipt.json",
+      "bytes": 6182,
+      "sha256": "8e76ab49a56bc673dfcbf9242590e3a2a9471618373048163d68afdf4a60441b",
+      "claimed": "8e76ab49a56bc673dfcbf9242590e3a2a9471618373048163d68afdf4a60441b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\l4-l5-occupied-disc-interface-receipt.json",
+      "bytes": 6168,
+      "sha256": "08ad11308abf0cde7510e5d66ed15c9c748e09e5fdead4be7d697fe0d1194e57",
+      "claimed": "08ad11308abf0cde7510e5d66ed15c9c748e09e5fdead4be7d697fe0d1194e57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\l5-s1-occupied-disc-interface-receipt.json",
+      "bytes": 6161,
+      "sha256": "309aeac53409988f26079bda7454287e469b03d1c607153a5f8698159ca15ae6",
+      "claimed": "309aeac53409988f26079bda7454287e469b03d1c607153a5f8698159ca15ae6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\lumbar-exact-apposed-foraminal-proof.json",
+      "bytes": 166942,
+      "sha256": "80dd8b6add7691d9199424ae88e80a441f8ff35fd95ac91491af6d200a14b4b9",
+      "claimed": "80dd8b6add7691d9199424ae88e80a441f8ff35fd95ac91491af6d200a14b4b9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\lumbar-fit-facet-and-disc-footprints.json",
+      "bytes": 12078,
+      "sha256": "f42ca227bbec7812f27f56f4476df59699f63d5c6ab541e83d9c01c9d3d2a2e6",
+      "claimed": "f42ca227bbec7812f27f56f4476df59699f63d5c6ab541e83d9c01c9d3d2a2e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\lumbar-fit-native-proper-crossing-test.json",
+      "bytes": 2198,
+      "sha256": "9e79db7df264e8ae7c20274672776d65970270444802af910c293ce6c20e338e",
+      "claimed": "9e79db7df264e8ae7c20274672776d65970270444802af910c293ce6c20e338e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\lumbar-l2-l3-left-foraminal-egress-proof.json",
+      "bytes": 78568,
+      "sha256": "61e430bfaa804bbca289a6c7537ba35e8b8f702f06a12f02c5f661d60aee76a3",
+      "claimed": "61e430bfaa804bbca289a6c7537ba35e8b8f702f06a12f02c5f661d60aee76a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\lumbar-l2-l3-right-foraminal-egress-proof.json",
+      "bytes": 76973,
+      "sha256": "852e52c4ff3d7c9ad7c3a02ae9ad130337a3846e8fd03b07504fd696692adc90",
+      "claimed": "852e52c4ff3d7c9ad7c3a02ae9ad130337a3846e8fd03b07504fd696692adc90"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\lumbar-l3-canal-physical-and-signed-proof.json",
+      "bytes": 2590,
+      "sha256": "56a5a17c4d84ac05ea11fc613c2eb0d39aebfa1c05d5043613305e675538723f",
+      "claimed": "56a5a17c4d84ac05ea11fc613c2eb0d39aebfa1c05d5043613305e675538723f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\native-apposed-foraminal-exit-route.json",
+      "bytes": 7233,
+      "sha256": "ad5b357dae15651a828647c14a3e11499126bbd69a404be14bd0bb9ea7d83922",
+      "claimed": "ad5b357dae15651a828647c14a3e11499126bbd69a404be14bd0bb9ea7d83922"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\native-axial-canal-route.json",
+      "bytes": 14446,
+      "sha256": "66d2a31ac8b166a3b34b8cab7bd3405f1fb2968f18e98ec5fa0aef84958e7a9b",
+      "claimed": "66d2a31ac8b166a3b34b8cab7bd3405f1fb2968f18e98ec5fa0aef84958e7a9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\native-foraminal-exit-route.json",
+      "bytes": 7233,
+      "sha256": "13400fb6a6b3dbf668e2725e00a6abcfcd2a6b86584fadcd4f69792b4cf120cf",
+      "claimed": "13400fb6a6b3dbf668e2725e00a6abcfcd2a6b86584fadcd4f69792b4cf120cf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\proofs.py",
+      "bytes": 11593,
+      "sha256": "806472cb6c0b22767bd42e2c4d75455a7d6fefe9d53a46eea9d22c9a0d587779",
+      "claimed": "806472cb6c0b22767bd42e2c4d75455a7d6fefe9d53a46eea9d22c9a0d587779"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\regions.py",
+      "bytes": 2599,
+      "sha256": "299f7732e83b16b637ec8f6cfc2975c2f91052e6046125208dcda7ff0c3b2a9b",
+      "claimed": "299f7732e83b16b637ec8f6cfc2975c2f91052e6046125208dcda7ff0c3b2a9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\release.py",
+      "bytes": 20468,
+      "sha256": "0bb33469c4929ab21ff46b6405d139b5b180f1b94ff9865066ffa4688644e425",
+      "claimed": "0bb33469c4929ab21ff46b6405d139b5b180f1b94ff9865066ffa4688644e425"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\routes.py",
+      "bytes": 6081,
+      "sha256": "333182ef3447039cce433cd4c5201df68d4f02cef0c8f8797475e09b501ea491",
+      "claimed": "333182ef3447039cce433cd4c5201df68d4f02cef0c8f8797475e09b501ea491"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\sections.py",
+      "bytes": 2683,
+      "sha256": "01112eb9056e59c7189c1eb179501a86ade8118497d68b0d861a929eb6dc4415",
+      "claimed": "01112eb9056e59c7189c1eb179501a86ade8118497d68b0d861a929eb6dc4415"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\strata.py",
+      "bytes": 4807,
+      "sha256": "f39c34a320375803cba810f420af779fb10c9ee8c12111565937f7953a75f90b",
+      "claimed": "f39c34a320375803cba810f420af779fb10c9ee8c12111565937f7953a75f90b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\export\\verification\\target-reviews.json",
+      "bytes": 5816,
+      "sha256": "e5e893e854a9c7e340fa80fe84abb2da19e18bc49d856a1f4174428290d39477",
+      "claimed": "e5e893e854a9c7e340fa80fe84abb2da19e18bc49d856a1f4174428290d39477"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2-exact-complete-graph-readback.log",
+      "bytes": 110678,
+      "sha256": "6248d7bad737ad072b8c0fa43bc1d9e34f8f2b5b42c9590a7a26be722814ac1a",
+      "claimed": "6248d7bad737ad072b8c0fa43bc1d9e34f8f2b5b42c9590a7a26be722814ac1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2-rig-readback.log",
+      "bytes": 10548,
+      "sha256": "ba9c5f2f7973512cb969864199e08acdc45494f43f2988af9af39d07d2a8dc53",
+      "claimed": "ba9c5f2f7973512cb969864199e08acdc45494f43f2988af9af39d07d2a8dc53"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2.hmc",
+      "bytes": 53193895,
+      "sha256": "47ce62aa89a5e825420956b341b9f547b28dcefe603a3e35be73d095b564ed02",
+      "claimed": "47ce62aa89a5e825420956b341b9f547b28dcefe603a3e35be73d095b564ed02"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2.q42",
+      "bytes": 9728,
+      "sha256": "41895486d7e65c85a41e5863fc26f7929ec49d2f5709d03c833f02de3b7e4daf",
+      "claimed": "41895486d7e65c85a41e5863fc26f7929ec49d2f5709d03c833f02de3b7e4daf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\l1-FMA.log",
+      "bytes": 248,
+      "sha256": "e1c5e2c0ccc504cc2ffbc972975b30852baadc180a7e3e519ac2d2a2da10a399",
+      "claimed": "e1c5e2c0ccc504cc2ffbc972975b30852baadc180a7e3e519ac2d2a2da10a399"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\l1-UBERON.log",
+      "bytes": 240,
+      "sha256": "0d3aa7948eeaa3a271da0ddcd7f384c3d7e74807c82bf31bbd18740d2a62d239",
+      "claimed": "0d3aa7948eeaa3a271da0ddcd7f384c3d7e74807c82bf31bbd18740d2a62d239"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\l3-FMA.log",
+      "bytes": 248,
+      "sha256": "98c92fed4c9688b780217ea81534ef8ed57a9e14edd30dd8c8a8e624d3b4fd00",
+      "claimed": "98c92fed4c9688b780217ea81534ef8ed57a9e14edd30dd8c8a8e624d3b4fd00"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\l3-UBERON.log",
+      "bytes": 240,
+      "sha256": "3ffbf4a78cd595c2e5b24f55e5c424d4ee0cb8d73e6e757eced11603780e1ec6",
+      "claimed": "3ffbf4a78cd595c2e5b24f55e5c424d4ee0cb8d73e6e757eced11603780e1ec6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\l5-FMA.log",
+      "bytes": 248,
+      "sha256": "73a55a52f4b350e26609ba87dbd2d5f46e5f1f15e69f9a397aa1f606901e03e6",
+      "claimed": "73a55a52f4b350e26609ba87dbd2d5f46e5f1f15e69f9a397aa1f606901e03e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\l5-UBERON.log",
+      "bytes": 240,
+      "sha256": "c96e1ed36565b7aa2cd474ae7a1125a30280c4813ae80f38c5a785f6c6518c40",
+      "claimed": "c96e1ed36565b7aa2cd474ae7a1125a30280c4813ae80f38c5a785f6c6518c40"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\manifest.q42.yaml",
+      "bytes": 603,
+      "sha256": "ba90710ca257fe59d9dc7d357446bb6985c82966d8ff3d156fbe6d532880803d",
+      "claimed": "ba90710ca257fe59d9dc7d357446bb6985c82966d8ff3d156fbe6d532880803d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\member-verification.json",
+      "bytes": 19418,
+      "sha256": "86f5a88723e95ee1f349a3d49cdf2c7ae28b31df2951b4f5c2afdfedca900f8e",
+      "claimed": "86f5a88723e95ee1f349a3d49cdf2c7ae28b31df2951b4f5c2afdfedca900f8e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\native-model-validation.json",
+      "bytes": 6865,
+      "sha256": "db498b58a375c0d438d5c30f448a470222ca7055794f97ab8a077c49144020f4",
+      "claimed": "db498b58a375c0d438d5c30f448a470222ca7055794f97ab8a077c49144020f4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\native-model.log",
+      "bytes": 31912,
+      "sha256": "42cd2513ba753c83aefe0164fe18927a43fb8a1ae8ce6a96db7677e57c98975b",
+      "claimed": "42cd2513ba753c83aefe0164fe18927a43fb8a1ae8ce6a96db7677e57c98975b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\native-rig-q42-parity.json",
+      "bytes": 9863,
+      "sha256": "789a176e052e869ed34ea1437d2745a081e57b0e936f33695324d6bf28104560",
+      "claimed": "789a176e052e869ed34ea1437d2745a081e57b0e936f33695324d6bf28104560"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\ontology-verification.json",
+      "bytes": 28929,
+      "sha256": "0e744d3b44e1b8bdf9e4b8422d48d00c1b09f0f85a6632c9dced6af8d25d4910",
+      "claimed": "0e744d3b44e1b8bdf9e4b8422d48d00c1b09f0f85a6632c9dced6af8d25d4910"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 346601,
+      "sha256": "c8182f40f91cd5934a5edfb633c558333d17bcea581ef33c9b34599cf29f832f",
+      "claimed": "c8182f40f91cd5934a5edfb633c558333d17bcea581ef33c9b34599cf29f832f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\preview\\index.html",
+      "bytes": 1628083,
+      "sha256": "3076fffacdf5ddcbef80b077d8c4e949bbab842601f513db1ed7b4350446c33e",
+      "claimed": "3076fffacdf5ddcbef80b077d8c4e949bbab842601f513db1ed7b4350446c33e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\preview\\review-receipt.json",
+      "bytes": 3961,
+      "sha256": "000a596568c246c3b6dc916e372f969e56270f1b3e397459f4ccabe4520b72c5",
+      "claimed": "000a596568c246c3b6dc916e372f969e56270f1b3e397459f4ccabe4520b72c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 403764,
+      "sha256": "4fddd30dc19eaffd32f7538d97058033b185940c63a75e6ccd7d70cc58271865",
+      "claimed": "4fddd30dc19eaffd32f7538d97058033b185940c63a75e6ccd7d70cc58271865"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 453376,
+      "sha256": "b69783f0f9b536485e54a9c9b2f2d963975cfce518622ba4b362bc794778a31a",
+      "claimed": "b69783f0f9b536485e54a9c9b2f2d963975cfce518622ba4b362bc794778a31a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\preview.log",
+      "bytes": 126,
+      "sha256": "f11ff78bd69afe72e15670826d9cd6f5bfb7667565d2924005489bec0fdcf5c9",
+      "claimed": "f11ff78bd69afe72e15670826d9cd6f5bfb7667565d2924005489bec0fdcf5c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\produce.log",
+      "bytes": 436,
+      "sha256": "19fc0a9c7fc43bd55333bbe4d72f8594ca511f019dddbb3cf748eaa1edc840e5",
+      "claimed": "19fc0a9c7fc43bd55333bbe4d72f8594ca511f019dddbb3cf748eaa1edc840e5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\reopen.log",
+      "bytes": 450,
+      "sha256": "bde18dfbf7284fee10c6a220073370f16b31482f93c8f50db72d9c78eed0e1b9",
+      "claimed": "bde18dfbf7284fee10c6a220073370f16b31482f93c8f50db72d9c78eed0e1b9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\source.vibe",
+      "bytes": 13445,
+      "sha256": "f106f6f747441bae99e14ca1dd7f11d892ac55f02054177d0c0aadc46c2e2e4e",
+      "claimed": "f106f6f747441bae99e14ca1dd7f11d892ac55f02054177d0c0aadc46c2e2e4e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\species.md",
+      "bytes": 905,
+      "sha256": "a1612f6b2ba8bc9ac566ebacdf9d1fc5a0e82e34e7e6365711604cd5537df9e0",
+      "claimed": "a1612f6b2ba8bc9ac566ebacdf9d1fc5a0e82e34e7e6365711604cd5537df9e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2.hmc",
+      "bytes": 53193895,
+      "sha256": "47ce62aa89a5e825420956b341b9f547b28dcefe603a3e35be73d095b564ed02",
+      "claimed": "47ce62aa89a5e825420956b341b9f547b28dcefe603a3e35be73d095b564ed02"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\verify.log",
+      "bytes": 16045,
+      "sha256": "b5e91e69d2e32388e55980f309a2aff4d6e3c8676811a0965d31b7355d23ee58",
+      "claimed": "b5e91e69d2e32388e55980f309a2aff4d6e3c8676811a0965d31b7355d23ee58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\classify_contacts.py",
+      "bytes": 3598,
+      "sha256": "8fd20a082a998e17c6888bd7c680e54e6524a67c07b3a00712ec8a0fa2543461",
+      "claimed": "8fd20a082a998e17c6888bd7c680e54e6524a67c07b3a00712ec8a0fa2543461"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\contact_margins.py",
+      "bytes": 3352,
+      "sha256": "e2647b0f9a33d3b416101d77fae4487344efca460fd9a00217db4cf10e3e4fe3",
+      "claimed": "e2647b0f9a33d3b416101d77fae4487344efca460fd9a00217db4cf10e3e4fe3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\discs.py",
+      "bytes": 3335,
+      "sha256": "03d3ee690d7449d266a7cd2f0c1f886481b17b8851b485f79f3108a4e4b4e3ba",
+      "claimed": "03d3ee690d7449d266a7cd2f0c1f886481b17b8851b485f79f3108a4e4b4e3ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\display.py",
+      "bytes": 1453,
+      "sha256": "25fdf00bd84ffa33f6b4b7133109d525b4f66419c0ecb1cd68360058b276165e",
+      "claimed": "25fdf00bd84ffa33f6b4b7133109d525b4f66419c0ecb1cd68360058b276165e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\facets.py",
+      "bytes": 2983,
+      "sha256": "731897096a41630a5d05310d88e8446f9735349ad43ff7ca56a6aca35bb1fdb6",
+      "claimed": "731897096a41630a5d05310d88e8446f9735349ad43ff7ca56a6aca35bb1fdb6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\fitted-foramen-physical-plane-sweep.json",
+      "bytes": 44972,
+      "sha256": "9775c526dbfc8740b34318b5bee9636d62402520cc3dc2c4c64f121009b9a954",
+      "claimed": "9775c526dbfc8740b34318b5bee9636d62402520cc3dc2c4c64f121009b9a954"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\foramen_boundary.py",
+      "bytes": 6138,
+      "sha256": "e93811857dc53cc6ce404a2b9aa3502851e0a5bffcd815d96ae1198af704f68d",
+      "claimed": "e93811857dc53cc6ce404a2b9aa3502851e0a5bffcd815d96ae1198af704f68d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\foramen_planes.py",
+      "bytes": 1898,
+      "sha256": "b352ecb25f2aa25ae61be134a80ccf51f66831784441a92efb29c5d860c6f73b",
+      "claimed": "b352ecb25f2aa25ae61be134a80ccf51f66831784441a92efb29c5d860c6f73b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\geometry_check.py",
+      "bytes": 5321,
+      "sha256": "1dcdb1fe6e6c3b5dfd080f79cea075b560e4d4e7d375314900034eafd1f09b50",
+      "claimed": "1dcdb1fe6e6c3b5dfd080f79cea075b560e4d4e7d375314900034eafd1f09b50"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\l1-l2-occupied-disc-interface-receipt.json",
+      "bytes": 6160,
+      "sha256": "4783f0331e813106b2f5ffb782db391e09db0c11898c720e5bf99c6cc5fba34d",
+      "claimed": "4783f0331e813106b2f5ffb782db391e09db0c11898c720e5bf99c6cc5fba34d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\l2-l3-occupied-disc-interface-receipt.json",
+      "bytes": 6204,
+      "sha256": "809838aeff88b3ff59b830b83462ceb5ef2cec1538a6daa5a724f69e38321c34",
+      "claimed": "809838aeff88b3ff59b830b83462ceb5ef2cec1538a6daa5a724f69e38321c34"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\l3-l4-occupied-disc-interface-receipt.json",
+      "bytes": 6182,
+      "sha256": "8e76ab49a56bc673dfcbf9242590e3a2a9471618373048163d68afdf4a60441b",
+      "claimed": "8e76ab49a56bc673dfcbf9242590e3a2a9471618373048163d68afdf4a60441b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\l4-l5-occupied-disc-interface-receipt.json",
+      "bytes": 6168,
+      "sha256": "08ad11308abf0cde7510e5d66ed15c9c748e09e5fdead4be7d697fe0d1194e57",
+      "claimed": "08ad11308abf0cde7510e5d66ed15c9c748e09e5fdead4be7d697fe0d1194e57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\l5-s1-occupied-disc-interface-receipt.json",
+      "bytes": 6161,
+      "sha256": "309aeac53409988f26079bda7454287e469b03d1c607153a5f8698159ca15ae6",
+      "claimed": "309aeac53409988f26079bda7454287e469b03d1c607153a5f8698159ca15ae6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\lumbar-exact-apposed-foraminal-proof.json",
+      "bytes": 166942,
+      "sha256": "80dd8b6add7691d9199424ae88e80a441f8ff35fd95ac91491af6d200a14b4b9",
+      "claimed": "80dd8b6add7691d9199424ae88e80a441f8ff35fd95ac91491af6d200a14b4b9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\lumbar-fit-facet-and-disc-footprints.json",
+      "bytes": 12078,
+      "sha256": "f42ca227bbec7812f27f56f4476df59699f63d5c6ab541e83d9c01c9d3d2a2e6",
+      "claimed": "f42ca227bbec7812f27f56f4476df59699f63d5c6ab541e83d9c01c9d3d2a2e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\lumbar-fit-native-proper-crossing-test.json",
+      "bytes": 2198,
+      "sha256": "9e79db7df264e8ae7c20274672776d65970270444802af910c293ce6c20e338e",
+      "claimed": "9e79db7df264e8ae7c20274672776d65970270444802af910c293ce6c20e338e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\lumbar-l2-l3-left-foraminal-egress-proof.json",
+      "bytes": 78568,
+      "sha256": "61e430bfaa804bbca289a6c7537ba35e8b8f702f06a12f02c5f661d60aee76a3",
+      "claimed": "61e430bfaa804bbca289a6c7537ba35e8b8f702f06a12f02c5f661d60aee76a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\lumbar-l2-l3-right-foraminal-egress-proof.json",
+      "bytes": 76973,
+      "sha256": "852e52c4ff3d7c9ad7c3a02ae9ad130337a3846e8fd03b07504fd696692adc90",
+      "claimed": "852e52c4ff3d7c9ad7c3a02ae9ad130337a3846e8fd03b07504fd696692adc90"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\lumbar-l3-canal-physical-and-signed-proof.json",
+      "bytes": 2590,
+      "sha256": "56a5a17c4d84ac05ea11fc613c2eb0d39aebfa1c05d5043613305e675538723f",
+      "claimed": "56a5a17c4d84ac05ea11fc613c2eb0d39aebfa1c05d5043613305e675538723f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\controls\\axial-l3-vertebral-canal-and-lateral-recess.json",
+      "bytes": 1368,
+      "sha256": "141f1e67d7d3c9e5827b4bb53c3dd743bb9c6dcadefc65bae2ff33f2f7861590",
+      "claimed": "141f1e67d7d3c9e5827b4bb53c3dd743bb9c6dcadefc65bae2ff33f2f7861590"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\controls\\coronal-l1-l5-pedicles-and-facets.json",
+      "bytes": 1034,
+      "sha256": "8183c228d41b6b73cdcccb80095154c8865681bf9299a91c7918a1e85ca69072",
+      "claimed": "8183c228d41b6b73cdcccb80095154c8865681bf9299a91c7918a1e85ca69072"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\controls\\midsagittal-l1-l5-vertebrae-and-discs.json",
+      "bytes": 1368,
+      "sha256": "f4f684689bb1c02db8793054a42aa0fe067bc4709a548d48dc628943b08ec0f6",
+      "claimed": "f4f684689bb1c02db8793054a42aa0fe067bc4709a548d48dc628943b08ec0f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\sections\\l1-l2-registered-intact-optic-tissue.json",
+      "bytes": 1047,
+      "sha256": "0183bcfd85e7e75518db443bf4d2ae537d5bac1dbbe0de3649c45a8e11a865ff",
+      "claimed": "0183bcfd85e7e75518db443bf4d2ae537d5bac1dbbe0de3649c45a8e11a865ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\sections\\l1-l2-registered-intact-tissue.json",
+      "bytes": 1047,
+      "sha256": "862814e960c9a01a96a20ef4f34bc8eab5d7f14a6c9602501637105b9dcf0c3b",
+      "claimed": "862814e960c9a01a96a20ef4f34bc8eab5d7f14a6c9602501637105b9dcf0c3b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\sections\\l1-l2-registered-nucleus-teaching-dissection.json",
+      "bytes": 1392,
+      "sha256": "8c8302d1e5de46d8ab27246d77192117a0f01ce9b2460a5b1e76782f778afc52",
+      "claimed": "8c8302d1e5de46d8ab27246d77192117a0f01ce9b2460a5b1e76782f778afc52"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\sections\\l2-l3-registered-intact-optic-tissue.json",
+      "bytes": 1048,
+      "sha256": "7fa3ddea3e71e9268e80a84c6de5fd47fa3c06bf610769ec0c32e11bef7c9874",
+      "claimed": "7fa3ddea3e71e9268e80a84c6de5fd47fa3c06bf610769ec0c32e11bef7c9874"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\sections\\l2-l3-registered-intact-tissue.json",
+      "bytes": 1048,
+      "sha256": "9cf12523cdd9256d95fbd03458315d02bd2fc9afb70da41d8add0a4d1c73f464",
+      "claimed": "9cf12523cdd9256d95fbd03458315d02bd2fc9afb70da41d8add0a4d1c73f464"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\sections\\l2-l3-registered-nucleus-teaching-dissection.json",
+      "bytes": 1393,
+      "sha256": "f4e4410c37e5172f48ad800118031aba149679e16fa43b78959f76321a87eadd",
+      "claimed": "f4e4410c37e5172f48ad800118031aba149679e16fa43b78959f76321a87eadd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\sections\\l3-l4-registered-intact-optic-tissue.json",
+      "bytes": 1048,
+      "sha256": "e66b3e3fd7584517938353526ca379132d9039e8d0f925aee0f205f73ea9d30b",
+      "claimed": "e66b3e3fd7584517938353526ca379132d9039e8d0f925aee0f205f73ea9d30b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\sections\\l3-l4-registered-intact-tissue.json",
+      "bytes": 1048,
+      "sha256": "9b24d5d48e1d68bc5369d80c83c35252e65d54fe5710ed49ef5014d6f036e88b",
+      "claimed": "9b24d5d48e1d68bc5369d80c83c35252e65d54fe5710ed49ef5014d6f036e88b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\sections\\l3-l4-registered-nucleus-teaching-dissection.json",
+      "bytes": 1392,
+      "sha256": "6b3bd77b0ec85718fa6aa82132b7a5c6141322c70b590107d45b64f823e9b211",
+      "claimed": "6b3bd77b0ec85718fa6aa82132b7a5c6141322c70b590107d45b64f823e9b211"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\sections\\l4-l5-registered-intact-optic-tissue.json",
+      "bytes": 1048,
+      "sha256": "88b060e4f19307a0908e6c32d3a96110118d8f2b8f42c8405c6e9ba79449a3e5",
+      "claimed": "88b060e4f19307a0908e6c32d3a96110118d8f2b8f42c8405c6e9ba79449a3e5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\sections\\l4-l5-registered-intact-tissue.json",
+      "bytes": 1048,
+      "sha256": "dab9ddfe68710e7dc7f6ea739ccbb6ef136476e110f0d689f38e967c1daaa4ff",
+      "claimed": "dab9ddfe68710e7dc7f6ea739ccbb6ef136476e110f0d689f38e967c1daaa4ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\sections\\l4-l5-registered-nucleus-teaching-dissection.json",
+      "bytes": 1392,
+      "sha256": "3c2074b00dc06c3057666ee12c6653676c7fa29e7da91aea5eeb5a4f447ead4c",
+      "claimed": "3c2074b00dc06c3057666ee12c6653676c7fa29e7da91aea5eeb5a4f447ead4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\sections\\l5-s1-registered-intact-optic-tissue.json",
+      "bytes": 1046,
+      "sha256": "c0a38806d29c549b723a5e87be30d33a50beab813f3beb7ee96e554e8739793a",
+      "claimed": "c0a38806d29c549b723a5e87be30d33a50beab813f3beb7ee96e554e8739793a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\sections\\l5-s1-registered-intact-tissue.json",
+      "bytes": 1046,
+      "sha256": "f8a26cd699e9a6d28de4e3b8f0c750c9863552fadff8c91662e7efa3f6723754",
+      "claimed": "f8a26cd699e9a6d28de4e3b8f0c750c9863552fadff8c91662e7efa3f6723754"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\sections\\l5-s1-registered-nucleus-teaching-dissection.json",
+      "bytes": 1391,
+      "sha256": "98cd609b5f7197319997ff81800ec6a6e96fcdc48cf652ce8188cbf55137adf9",
+      "claimed": "98cd609b5f7197319997ff81800ec6a6e96fcdc48cf652ce8188cbf55137adf9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\source.vibe",
+      "bytes": 6153,
+      "sha256": "69d4335c4d92757448e0fddee84f74697c8d0c339bc255437df1a1191a92436d",
+      "claimed": "69d4335c4d92757448e0fddee84f74697c8d0c339bc255437df1a1191a92436d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-enucleated-l2-l3\\export\\l2-l3-enucleated-section-source.10d",
+      "bytes": 285248,
+      "sha256": "2e02fc29f148933b2b5039bf170637a4795a3fd23635778543eab91243b9d852",
+      "claimed": "2e02fc29f148933b2b5039bf170637a4795a3fd23635778543eab91243b9d852"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-enucleated-l2-l3\\export\\l2-l3-enucleated.sdfb",
+      "bytes": 244288,
+      "sha256": "7c58e27a3fbcde2ebf647f4246160728c95c7672afcbb693f91097537775c8e9",
+      "claimed": "7c58e27a3fbcde2ebf647f4246160728c95c7672afcbb693f91097537775c8e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-enucleated-l2-l3\\source.vibe",
+      "bytes": 135597,
+      "sha256": "09dc410833887571d29e5163a3563bbeac215dc5747dcfa513519f3e838f31da",
+      "claimed": "09dc410833887571d29e5163a3563bbeac215dc5747dcfa513519f3e838f31da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-foraminal-exit-route.json",
+      "bytes": 7233,
+      "sha256": "ad5b357dae15651a828647c14a3e11499126bbd69a404be14bd0bb9ea7d83922",
+      "claimed": "ad5b357dae15651a828647c14a3e11499126bbd69a404be14bd0bb9ea7d83922"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-intact-l2-l3\\export\\l2-l3-intact-section-source.10d",
+      "bytes": 266816,
+      "sha256": "a70b00a86ab7b883bcd76c523c11bbade2136223206345ff1224a50c65d5f07a",
+      "claimed": "a70b00a86ab7b883bcd76c523c11bbade2136223206345ff1224a50c65d5f07a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-intact-l2-l3\\export\\l2-l3-intact.sdfb",
+      "bytes": 244288,
+      "sha256": "3e80fa9143e7277947fb60d439e5832a405908285150a0ad1eae5efdf580dfbd",
+      "claimed": "3e80fa9143e7277947fb60d439e5832a405908285150a0ad1eae5efdf580dfbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\export\\sections\\l2-l3-left-x-cut-2.json",
+      "bytes": 1375,
+      "sha256": "3a99406f87edb96d3778f5166118c8f78133d037e243feb6d9b98b0093844ec6",
+      "claimed": "3a99406f87edb96d3778f5166118c8f78133d037e243feb6d9b98b0093844ec6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\export\\sections\\l2-l3-right-x-cut-3.json",
+      "bytes": 1379,
+      "sha256": "c14b3b7847bee9a227d499e9b82955a3dc9758ab1e7ad626e52b2f54c8fcf945",
+      "claimed": "c14b3b7847bee9a227d499e9b82955a3dc9758ab1e7ad626e52b2f54c8fcf945"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\source.vibe",
+      "bytes": 4409,
+      "sha256": "83405f12dc9b6bc18e39754b02116b6e23a2637207427e82dcfff7d0f71f3784",
+      "claimed": "83405f12dc9b6bc18e39754b02116b6e23a2637207427e82dcfff7d0f71f3784"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\export\\apposed_pair-section-source.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539",
+      "claimed": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\export\\apposed_pair.sdfb",
+      "bytes": 202816,
+      "sha256": "fbba23b98648828781e7b577cdaf9437d347b0d3f3845b88ab549094d11cbb5f",
+      "claimed": "fbba23b98648828781e7b577cdaf9437d347b0d3f3845b88ab549094d11cbb5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\export\\capsule_left.10d",
+      "bytes": 9088,
+      "sha256": "9580992c80d8486795b17caf3542d272b07f5787999722d60e261108bb0b6904",
+      "claimed": "9580992c80d8486795b17caf3542d272b07f5787999722d60e261108bb0b6904"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\export\\capsule_right.10d",
+      "bytes": 9088,
+      "sha256": "165231424a13d053f22aa239519bff18b818bf3bf31500a37b34102e70efe856",
+      "claimed": "165231424a13d053f22aa239519bff18b818bf3bf31500a37b34102e70efe856"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\export\\intact_l2_l3_disc.10d",
+      "bytes": 21504,
+      "sha256": "5136e1af0ea28c01849a3be1da69d244afe735838d36a032fd5b917829de56b6",
+      "claimed": "5136e1af0ea28c01849a3be1da69d244afe735838d36a032fd5b917829de56b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\export\\l2.10d",
+      "bytes": 37760,
+      "sha256": "7e357e401d24f7b558559b8914cfa696274f57d90547b825bf7017c037789470",
+      "claimed": "7e357e401d24f7b558559b8914cfa696274f57d90547b825bf7017c037789470"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\export\\l3.10d",
+      "bytes": 38272,
+      "sha256": "fe867583b74a447b01057303deb276cf795b0b56372405c56395260a2baf7755",
+      "claimed": "fe867583b74a447b01057303deb276cf795b0b56372405c56395260a2baf7755"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\source.vibe",
+      "bytes": 245762,
+      "sha256": "4bd9b746e355d7aa111ccfa7d4280dae029f3ae3faa9d2c36ccef2bfb3717aa8",
+      "claimed": "4bd9b746e355d7aa111ccfa7d4280dae029f3ae3faa9d2c36ccef2bfb3717aa8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-nucleus-l2-l3\\export\\l2-l3-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "d4c4ac9e22667f96d4146e8075aee7e780f233a62afde14f740dae0e7a5f4c5a",
+      "claimed": "d4c4ac9e22667f96d4146e8075aee7e780f233a62afde14f740dae0e7a5f4c5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-axial-canal-route.json",
+      "bytes": 14446,
+      "sha256": "66d2a31ac8b166a3b34b8cab7bd3405f1fb2968f18e98ec5fa0aef84958e7a9b",
+      "claimed": "66d2a31ac8b166a3b34b8cab7bd3405f1fb2968f18e98ec5fa0aef84958e7a9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-cortical-facet-source\\export\\l1-registered-native-vertebra.10d",
+      "bytes": 37760,
+      "sha256": "2d8d76d2a639a66c8d89f1410d88edc284c4c76039d81023d16e5ab8b624ef2b",
+      "claimed": "2d8d76d2a639a66c8d89f1410d88edc284c4c76039d81023d16e5ab8b624ef2b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-cortical-facet-source\\export\\l4-registered-native-vertebra.10d",
+      "bytes": 39104,
+      "sha256": "9b54d1195ee3d68576310e085cce17ae027f102cf1b8dd4ab7f3e84ff068b836",
+      "claimed": "9b54d1195ee3d68576310e085cce17ae027f102cf1b8dd4ab7f3e84ff068b836"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-cortical-facet-source\\export\\l5-registered-native-vertebra.10d",
+      "bytes": 40192,
+      "sha256": "30a29b64ef95f6da1839eaf0c6b49a6dd64ef6d4c92a6d1a64e05ba46e8e0b8c",
+      "claimed": "30a29b64ef95f6da1839eaf0c6b49a6dd64ef6d4c92a6d1a64e05ba46e8e0b8c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-cortical-facet-source\\export\\s1-registered-native-vertebra.10d",
+      "bytes": 18752,
+      "sha256": "346d8c0801730f7f2bed2dda8c864d31079d9fe84a61f9d0f3bead781d15b8fe",
+      "claimed": "346d8c0801730f7f2bed2dda8c864d31079d9fe84a61f9d0f3bead781d15b8fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-cortical-facet-source\\source.vibe",
+      "bytes": 350609,
+      "sha256": "7dc819b16facf071677d0c735f546519245df8fd3db1dd3a195ec4e0318b9485",
+      "claimed": "7dc819b16facf071677d0c735f546519245df8fd3db1dd3a195ec4e0318b9485"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-apposed\\axial-l3-osseous-arch-display\\front-view-assumed.png",
+      "bytes": 378021,
+      "sha256": "af606f65e6f701943c889f0e68e31be3e4bdbe8a71ee9fbc1b42703d5078b38d",
+      "claimed": "af606f65e6f701943c889f0e68e31be3e4bdbe8a71ee9fbc1b42703d5078b38d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-apposed\\axial-l3-osseous-arch-display\\side-view-assumed.png",
+      "bytes": 427518,
+      "sha256": "1027340e797edd22175a5e7bbaf8961b6f715713be14b480114b474f0f25b4a4",
+      "claimed": "1027340e797edd22175a5e7bbaf8961b6f715713be14b480114b474f0f25b4a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-apposed\\axial-l3-osseous-arch-display\\three-quarter-view-assumed.png",
+      "bytes": 495312,
+      "sha256": "5ee7ea12348318e30992e0198160e5b96a7ae23306eeda00465150b14c4c25fb",
+      "claimed": "5ee7ea12348318e30992e0198160e5b96a7ae23306eeda00465150b14c4c25fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-apposed\\coronal-pedicle-and-facet-registration\\front-view-assumed.png",
+      "bytes": 314001,
+      "sha256": "c185c9364d2bccd51d81587ac8a5034aad23ae1283366ac66ac67a63bcfd1dc7",
+      "claimed": "c185c9364d2bccd51d81587ac8a5034aad23ae1283366ac66ac67a63bcfd1dc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-apposed\\coronal-pedicle-and-facet-registration\\side-view-assumed.png",
+      "bytes": 236499,
+      "sha256": "b2461c5ab3da4e7d9bd2b47e683f138b6a3e1517fadb3f0eff53fba203ed29b0",
+      "claimed": "b2461c5ab3da4e7d9bd2b47e683f138b6a3e1517fadb3f0eff53fba203ed29b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-apposed\\coronal-pedicle-and-facet-registration\\three-quarter-view-assumed.png",
+      "bytes": 321212,
+      "sha256": "cf5932bead085eaad469578f1bea0447eab81eefbddcd44482f58d6eb4506b7f",
+      "claimed": "cf5932bead085eaad469578f1bea0447eab81eefbddcd44482f58d6eb4506b7f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-apposed\\export\\axial-l3-osseous-arch-display.10d",
+      "bytes": 210496,
+      "sha256": "829d4e29b3fbf2e7737962cde3d0de5dc2206a8636d3394945fd13210570451d",
+      "claimed": "829d4e29b3fbf2e7737962cde3d0de5dc2206a8636d3394945fd13210570451d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-apposed\\export\\coronal-pedicle-and-facet-registration.10d",
+      "bytes": 124736,
+      "sha256": "0d3e9cef4031937978369108790a321ab82c3b749587bda7cd1ebc18969a51e7",
+      "claimed": "0d3e9cef4031937978369108790a321ab82c3b749587bda7cd1ebc18969a51e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-apposed\\export\\midsagittal-five-disc-registration.10d",
+      "bytes": 222400,
+      "sha256": "728e905eed37f893c5780628f546e3c35ef19a9c65871a28aca11de8070b0b82",
+      "claimed": "728e905eed37f893c5780628f546e3c35ef19a9c65871a28aca11de8070b0b82"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-apposed\\midsagittal-five-disc-registration\\front-view-assumed.png",
+      "bytes": 250891,
+      "sha256": "7f7559db708f7cf1dd31e07108fb84ea8bc250d5a9d24b89c7dc2b99ad507881",
+      "claimed": "7f7559db708f7cf1dd31e07108fb84ea8bc250d5a9d24b89c7dc2b99ad507881"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-apposed\\midsagittal-five-disc-registration\\side-view-assumed.png",
+      "bytes": 282026,
+      "sha256": "12ad7c831d9e6780a9c9e2f5af5cbdde23febc3100a0ee651e5ff99f84f6c936",
+      "claimed": "12ad7c831d9e6780a9c9e2f5af5cbdde23febc3100a0ee651e5ff99f84f6c936"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-apposed\\midsagittal-five-disc-registration\\three-quarter-view-assumed.png",
+      "bytes": 298348,
+      "sha256": "e4897f11de293f61fe12721718ccf3fa415563fff5a3954b56646407faf9d916",
+      "claimed": "e4897f11de293f61fe12721718ccf3fa415563fff5a3954b56646407faf9d916"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l1-l2\\export\\l1-l2-enucleated-section-source.10d",
+      "bytes": 258752,
+      "sha256": "825f1f4ec2376b0738b4ec7427362945dcb45beb566fb15442555cd6f041b7d4",
+      "claimed": "825f1f4ec2376b0738b4ec7427362945dcb45beb566fb15442555cd6f041b7d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l1-l2\\export\\l1-l2-enucleated.sdfb",
+      "bytes": 217792,
+      "sha256": "373e64d42276398f49acf7d2f954a93200decf2686611b0d0eafdc4cde1c2537",
+      "claimed": "373e64d42276398f49acf7d2f954a93200decf2686611b0d0eafdc4cde1c2537"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l1-l2\\source.vibe",
+      "bytes": 133880,
+      "sha256": "c07586338a6ddbe6735136099a9219964c30ca68684562e103cf94a95622644b",
+      "claimed": "c07586338a6ddbe6735136099a9219964c30ca68684562e103cf94a95622644b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l3-l4\\export\\l3-l4-enucleated-section-source.10d",
+      "bytes": 281792,
+      "sha256": "6fdb7f1610ec4f2d3aa22c9045afb0e5f699112b3691fd4275e5bb1fe8023929",
+      "claimed": "6fdb7f1610ec4f2d3aa22c9045afb0e5f699112b3691fd4275e5bb1fe8023929"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l3-l4\\export\\l3-l4-enucleated.sdfb",
+      "bytes": 240832,
+      "sha256": "f8ab22a92af516c1f1ce2a7ffec148bd0f12bf152631bfd6dbff40d2ee641e40",
+      "claimed": "f8ab22a92af516c1f1ce2a7ffec148bd0f12bf152631bfd6dbff40d2ee641e40"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l3-l4\\source.vibe",
+      "bytes": 135704,
+      "sha256": "0568d5939e8fc47f1fee2c60899688fdd854c57358fc9e6d27f275348da3f37a",
+      "claimed": "0568d5939e8fc47f1fee2c60899688fdd854c57358fc9e6d27f275348da3f37a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l4-l5\\export\\l4-l5-enucleated-section-source.10d",
+      "bytes": 266816,
+      "sha256": "3e966d3fe8e323f3b692c05e21056a3189f11d5b4a70afbd8c18e05f552a3bd1",
+      "claimed": "3e966d3fe8e323f3b692c05e21056a3189f11d5b4a70afbd8c18e05f552a3bd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l4-l5\\export\\l4-l5-enucleated.sdfb",
+      "bytes": 225856,
+      "sha256": "313cf8e961d110f3517a1faf6f05f828b820bbd60b62150aaf78ff2b288c9a7f",
+      "claimed": "313cf8e961d110f3517a1faf6f05f828b820bbd60b62150aaf78ff2b288c9a7f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l4-l5\\source.vibe",
+      "bytes": 135208,
+      "sha256": "09c4e05b1f64b56b0a174d627be2cca5f57d5993de35670a36769186a6e23f0b",
+      "claimed": "09c4e05b1f64b56b0a174d627be2cca5f57d5993de35670a36769186a6e23f0b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l5-s1\\export\\l5-s1-enucleated-section-source.10d",
+      "bytes": 259904,
+      "sha256": "825116534f514919b1c2a194f79902fc4ca2b16d0aa7e1a926fd6b93b94a21a4",
+      "claimed": "825116534f514919b1c2a194f79902fc4ca2b16d0aa7e1a926fd6b93b94a21a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l5-s1\\export\\l5-s1-enucleated.sdfb",
+      "bytes": 218944,
+      "sha256": "ef79291ad0fa22f9131a4da01e8b4eb207e9cb652ec2a14d1cfc16778f37767d",
+      "claimed": "ef79291ad0fa22f9131a4da01e8b4eb207e9cb652ec2a14d1cfc16778f37767d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l5-s1\\source.vibe",
+      "bytes": 134645,
+      "sha256": "a040127b6add0cb82923e8e12e990ff1a8b483b597610dfcc60a72b099cc2ba5",
+      "claimed": "a040127b6add0cb82923e8e12e990ff1a8b483b597610dfcc60a72b099cc2ba5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-gross-apposed\\export\\gross-apposed-lumbar-reference.10d",
+      "bytes": 528384,
+      "sha256": "790ff3b16001f29f68c81bb73a8ec9246c969117bf9e6ebb6e4b4c067f5e2a5e",
+      "claimed": "790ff3b16001f29f68c81bb73a8ec9246c969117bf9e6ebb6e4b4c067f5e2a5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-intact-l1-l2\\export\\l1-l2-intact-section-source.10d",
+      "bytes": 240320,
+      "sha256": "c46115b50bd2b341bb9869a0323778c527254bc38a67c16164950527e5f0e3a7",
+      "claimed": "c46115b50bd2b341bb9869a0323778c527254bc38a67c16164950527e5f0e3a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-intact-l1-l2\\export\\l1-l2-intact.sdfb",
+      "bytes": 217792,
+      "sha256": "61fa6c716da9c73e2a4190526bbec8b768ad2487c74c7e042b1d629d58c36154",
+      "claimed": "61fa6c716da9c73e2a4190526bbec8b768ad2487c74c7e042b1d629d58c36154"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-intact-l3-l4\\export\\l3-l4-intact-section-source.10d",
+      "bytes": 263360,
+      "sha256": "f0e719e7a4a5a505687b033c51db339ece63e04b21cf330c4a85e7c55c0e43da",
+      "claimed": "f0e719e7a4a5a505687b033c51db339ece63e04b21cf330c4a85e7c55c0e43da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-intact-l3-l4\\export\\l3-l4-intact.sdfb",
+      "bytes": 240832,
+      "sha256": "42846518155f648aff29459fa0b3251d25ff5efd4c0791f9e9526618082d74de",
+      "claimed": "42846518155f648aff29459fa0b3251d25ff5efd4c0791f9e9526618082d74de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-intact-l4-l5\\export\\l4-l5-intact-section-source.10d",
+      "bytes": 248384,
+      "sha256": "d501d699e085f8f1e6cd71c9827484a2142be98c0844eed251477abdcca21a41",
+      "claimed": "d501d699e085f8f1e6cd71c9827484a2142be98c0844eed251477abdcca21a41"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-intact-l4-l5\\export\\l4-l5-intact.sdfb",
+      "bytes": 225856,
+      "sha256": "9e5c7ce0b6684ca80b7347b7aafdd97eebf9b776569368ed87218a90ef3a6aaa",
+      "claimed": "9e5c7ce0b6684ca80b7347b7aafdd97eebf9b776569368ed87218a90ef3a6aaa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-intact-l5-s1\\export\\l5-s1-intact-section-source.10d",
+      "bytes": 241472,
+      "sha256": "62a79e567d5c1ef13fa8dab2005236f9fdafa926a3d0944f5103fa03164fbf76",
+      "claimed": "62a79e567d5c1ef13fa8dab2005236f9fdafa926a3d0944f5103fa03164fbf76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-intact-l5-s1\\export\\l5-s1-intact.sdfb",
+      "bytes": 218944,
+      "sha256": "7a1756933f689b6516a7b41040d96c66740b841e3c4bea3f8aba164544bd6605",
+      "claimed": "7a1756933f689b6516a7b41040d96c66740b841e3c4bea3f8aba164544bd6605"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-nucleus-l1-l2\\export\\l1-l2-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "308a47eba530dc3c94fa13d94463ca0f000ecfa6b662b2f5ff19da81e0429541",
+      "claimed": "308a47eba530dc3c94fa13d94463ca0f000ecfa6b662b2f5ff19da81e0429541"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-nucleus-l3-l4\\export\\l3-l4-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "39798a19a7ceaef69b6e62ec3b0911d07e52eb3dee9009adcdf0e0d2155f3f89",
+      "claimed": "39798a19a7ceaef69b6e62ec3b0911d07e52eb3dee9009adcdf0e0d2155f3f89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-nucleus-l4-l5\\export\\l4-l5-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "179c4850faa830658dd6674f5cafba2fc70f949d4b1b344af8fdab642b94e4a1",
+      "claimed": "179c4850faa830658dd6674f5cafba2fc70f949d4b1b344af8fdab642b94e4a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-nucleus-l5-s1\\export\\l5-s1-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "c3ec5d19eb821d9fb877a694c8188f39e06247f7996043e0c344732a79acf431",
+      "claimed": "c3ec5d19eb821d9fb877a694c8188f39e06247f7996043e0c344732a79acf431"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-whole-apposed\\export\\female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2.10d",
+      "bytes": 905664,
+      "sha256": "5dc62a1f8304b1bcb7f261f23b6e4513462420c5d0eebf970ebb6ccd22cf91a6",
+      "claimed": "5dc62a1f8304b1bcb7f261f23b6e4513462420c5d0eebf970ebb6ccd22cf91a6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-whole-apposed\\export\\female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2.sdfb",
+      "bytes": 366400,
+      "sha256": "598539b4dd133c34cd446e89e67a85e70360ee1ce397a54d1c4d86780313806d",
+      "claimed": "598539b4dd133c34cd446e89e67a85e70360ee1ce397a54d1c4d86780313806d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-whole-apposed\\source.vibe",
+      "bytes": 1079902,
+      "sha256": "f2abfb8f67c277b0919cf900c82916225cc794748848493b1caa4df0ae3bc31d",
+      "claimed": "f2abfb8f67c277b0919cf900c82916225cc794748848493b1caa4df0ae3bc31d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foraminal-exit-route.json",
+      "bytes": 7233,
+      "sha256": "13400fb6a6b3dbf668e2725e00a6abcfcd2a6b86584fadcd4f69792b4cf120cf",
+      "claimed": "13400fb6a6b3dbf668e2725e00a6abcfcd2a6b86584fadcd4f69792b4cf120cf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l1-l2\\export\\l1-l2-whole-with-local-intact-optic.10d",
+      "bytes": 747200,
+      "sha256": "f33d776dfc7853ca1d0cc158fe0e4aa3225e69a4f5483a93f4da7d9101d2d510",
+      "claimed": "f33d776dfc7853ca1d0cc158fe0e4aa3225e69a4f5483a93f4da7d9101d2d510"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l1-l2\\export\\l1-l2-whole-with-local-intact-optic.sdfb",
+      "bytes": 217792,
+      "sha256": "61fa6c716da9c73e2a4190526bbec8b768ad2487c74c7e042b1d629d58c36154",
+      "claimed": "61fa6c716da9c73e2a4190526bbec8b768ad2487c74c7e042b1d629d58c36154"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l1-l2\\source.vibe",
+      "bytes": 1140578,
+      "sha256": "c7658ed92e2822c3606497733ae639a71b1cefc5bd76745c57fc537d09e856bb",
+      "claimed": "c7658ed92e2822c3606497733ae639a71b1cefc5bd76745c57fc537d09e856bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l2-l3\\export\\l2-l3-whole-with-local-intact-optic.10d",
+      "bytes": 773696,
+      "sha256": "ddb72a16ca2101d243a09dfeea79739af343ae676d30b7d8dbe605c7ee172689",
+      "claimed": "ddb72a16ca2101d243a09dfeea79739af343ae676d30b7d8dbe605c7ee172689"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l2-l3\\export\\l2-l3-whole-with-local-intact-optic.sdfb",
+      "bytes": 244288,
+      "sha256": "3e80fa9143e7277947fb60d439e5832a405908285150a0ad1eae5efdf580dfbd",
+      "claimed": "3e80fa9143e7277947fb60d439e5832a405908285150a0ad1eae5efdf580dfbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l2-l3\\source.vibe",
+      "bytes": 1141466,
+      "sha256": "2c6bb9d28e23bf8dcc74cc23be57348eeff925caa9b1e7dd343b9b8ec8ae9e55",
+      "claimed": "2c6bb9d28e23bf8dcc74cc23be57348eeff925caa9b1e7dd343b9b8ec8ae9e55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l3-l4\\export\\l3-l4-whole-with-local-intact-optic.10d",
+      "bytes": 770240,
+      "sha256": "e0927c94ca99d4f699ae231338851c93cba4610f97c5de02fcf847fcc58b7c2c",
+      "claimed": "e0927c94ca99d4f699ae231338851c93cba4610f97c5de02fcf847fcc58b7c2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l3-l4\\export\\l3-l4-whole-with-local-intact-optic.sdfb",
+      "bytes": 240832,
+      "sha256": "42846518155f648aff29459fa0b3251d25ff5efd4c0791f9e9526618082d74de",
+      "claimed": "42846518155f648aff29459fa0b3251d25ff5efd4c0791f9e9526618082d74de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l3-l4\\source.vibe",
+      "bytes": 1141443,
+      "sha256": "5b5c2bcff2eb7331289d29d1b87a191747a90a23c1737ec2facddf9498149275",
+      "claimed": "5b5c2bcff2eb7331289d29d1b87a191747a90a23c1737ec2facddf9498149275"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l4-l5\\export\\l4-l5-whole-with-local-intact-optic.10d",
+      "bytes": 755264,
+      "sha256": "2a7db918917944b10b15ad139e882f87711736c5f2fbd032169d1eac8b40594f",
+      "claimed": "2a7db918917944b10b15ad139e882f87711736c5f2fbd032169d1eac8b40594f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l4-l5\\export\\l4-l5-whole-with-local-intact-optic.sdfb",
+      "bytes": 225856,
+      "sha256": "9e5c7ce0b6684ca80b7347b7aafdd97eebf9b776569368ed87218a90ef3a6aaa",
+      "claimed": "9e5c7ce0b6684ca80b7347b7aafdd97eebf9b776569368ed87218a90ef3a6aaa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l4-l5\\source.vibe",
+      "bytes": 1141244,
+      "sha256": "34780c8c6f86d047efa4053256c19b8af510f6795f3c4824b0412f73172cc9e8",
+      "claimed": "34780c8c6f86d047efa4053256c19b8af510f6795f3c4824b0412f73172cc9e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l5-s1\\export\\l5-s1-whole-with-local-intact-optic.10d",
+      "bytes": 748352,
+      "sha256": "b549dae512f48621cd5ec1c05691f86bbe07c3b03b7909e979675cadcb2aca9f",
+      "claimed": "b549dae512f48621cd5ec1c05691f86bbe07c3b03b7909e979675cadcb2aca9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l5-s1\\export\\l5-s1-whole-with-local-intact-optic.sdfb",
+      "bytes": 218944,
+      "sha256": "7a1756933f689b6516a7b41040d96c66740b841e3c4bea3f8aba164544bd6605",
+      "claimed": "7a1756933f689b6516a7b41040d96c66740b841e3c4bea3f8aba164544bd6605"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l5-s1\\source.vibe",
+      "bytes": 1141049,
+      "sha256": "f4fdcfe9c59a925ff0bab938c86ea76fbcab432bfab8fe3523218adf6775d27d",
+      "claimed": "f4fdcfe9c59a925ff0bab938c86ea76fbcab432bfab8fe3523218adf6775d27d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-osseous-source-basal-fit\\source.vibe",
+      "bytes": 344258,
+      "sha256": "0245253d836608f7d8e0179fa1d27ad80234048bb2e650e4ff8b2a95801c8f16",
+      "claimed": "0245253d836608f7d8e0179fa1d27ad80234048bb2e650e4ff8b2a95801c8f16"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-region-foramen-fit\\export\\foramen-section-source.10d",
+      "bytes": 289920,
+      "sha256": "97a8686e586cebd0ae6e58a528b931c7d6e1a1a64e56b39186aed766a97c484e",
+      "claimed": "97a8686e586cebd0ae6e58a528b931c7d6e1a1a64e56b39186aed766a97c484e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-region-foramen-fit\\export\\foramen.sdfb",
+      "bytes": 202816,
+      "sha256": "da846b82ce8f27cec314df1201acebf61047cb9a80c7d6831f08c77fb566fd5e",
+      "claimed": "da846b82ce8f27cec314df1201acebf61047cb9a80c7d6831f08c77fb566fd5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-region-l2-apposed\\export\\l2-section-source.10d",
+      "bytes": 240448,
+      "sha256": "4c70f0d7b67066e202744662494f4d20f943a547565a1df8638d675a4171acd0",
+      "claimed": "4c70f0d7b67066e202744662494f4d20f943a547565a1df8638d675a4171acd0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-region-l2-apposed\\export\\l2.sdfb",
+      "bytes": 201664,
+      "sha256": "461925d8a945ddd930f35152863bf55e28b28855bf7d4038f6fb3df7fd6c6169",
+      "claimed": "461925d8a945ddd930f35152863bf55e28b28855bf7d4038f6fb3df7fd6c6169"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-region-l3-apposed\\export\\l3-section-source.10d",
+      "bytes": 238720,
+      "sha256": "d8427216ebc3c80eb045973dc1375ce097567418cae39cb5dafe613989584903",
+      "claimed": "d8427216ebc3c80eb045973dc1375ce097567418cae39cb5dafe613989584903"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-region-l3-apposed\\export\\l3.sdfb",
+      "bytes": 199360,
+      "sha256": "4be16b4aa6471da22de0e7513a57d9d2f2aacaa2b7a9964e0b1fa8ed522951d2",
+      "claimed": "4be16b4aa6471da22de0e7513a57d9d2f2aacaa2b7a9964e0b1fa8ed522951d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-region-l3-apposed\\source.vibe",
+      "bytes": 67415,
+      "sha256": "6df73edc8f837cab9044d39e3f41ff9e3995ce862e6c721cb6f6ec5ce074b27c",
+      "claimed": "6df73edc8f837cab9044d39e3f41ff9e3995ce862e6c721cb6f6ec5ce074b27c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-regional-cuts-apposed\\export\\sections\\axial-l2-registered-vertebral-canal.json",
+      "bytes": 1369,
+      "sha256": "824987b3918cc0cf009b305512dc41da5e605ce65a88675d4c4f6701f7166bac",
+      "claimed": "824987b3918cc0cf009b305512dc41da5e605ce65a88675d4c4f6701f7166bac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-regional-cuts-apposed\\export\\sections\\axial-l3-isolated-vertebral-canal.json",
+      "bytes": 1377,
+      "sha256": "a373b786a0997097641fbb6cf94b680e39712becde97199354f2b7ce657ed1a4",
+      "claimed": "a373b786a0997097641fbb6cf94b680e39712becde97199354f2b7ce657ed1a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-regional-cuts-apposed\\export\\sections\\parasagittal-left-l2-l3-natural-foraminal-exit.json",
+      "bytes": 1032,
+      "sha256": "28d5c37e9304a813615ec8f149a338ffc96f3bd28845aaa34f546b6b4c4ad392",
+      "claimed": "28d5c37e9304a813615ec8f149a338ffc96f3bd28845aaa34f546b6b4c4ad392"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-regional-cuts-apposed\\export\\sections\\parasagittal-right-l2-l3-natural-foraminal-exit.json",
+      "bytes": 1036,
+      "sha256": "f8b463b4d5e37d58e5a69d361abbddb1e5bae7c61d163b65266960b0d1c07d36",
+      "claimed": "f8b463b4d5e37d58e5a69d361abbddb1e5bae7c61d163b65266960b0d1c07d36"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-regional-cuts-apposed\\source.vibe",
+      "bytes": 1476,
+      "sha256": "9472038ae2d14b026a960df3dc9d4f7869fbeb1ab4444c6da79aac7c3adea03d",
+      "claimed": "9472038ae2d14b026a960df3dc9d4f7869fbeb1ab4444c6da79aac7c3adea03d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\proofs.py",
+      "bytes": 11593,
+      "sha256": "806472cb6c0b22767bd42e2c4d75455a7d6fefe9d53a46eea9d22c9a0d587779",
+      "claimed": "806472cb6c0b22767bd42e2c4d75455a7d6fefe9d53a46eea9d22c9a0d587779"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\regions.py",
+      "bytes": 2599,
+      "sha256": "299f7732e83b16b637ec8f6cfc2975c2f91052e6046125208dcda7ff0c3b2a9b",
+      "claimed": "299f7732e83b16b637ec8f6cfc2975c2f91052e6046125208dcda7ff0c3b2a9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\release.py",
+      "bytes": 20468,
+      "sha256": "0bb33469c4929ab21ff46b6405d139b5b180f1b94ff9865066ffa4688644e425",
+      "claimed": "0bb33469c4929ab21ff46b6405d139b5b180f1b94ff9865066ffa4688644e425"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\routes.py",
+      "bytes": 6081,
+      "sha256": "333182ef3447039cce433cd4c5201df68d4f02cef0c8f8797475e09b501ea491",
+      "claimed": "333182ef3447039cce433cd4c5201df68d4f02cef0c8f8797475e09b501ea491"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\sections.py",
+      "bytes": 2683,
+      "sha256": "01112eb9056e59c7189c1eb179501a86ade8118497d68b0d861a929eb6dc4415",
+      "claimed": "01112eb9056e59c7189c1eb179501a86ade8118497d68b0d861a929eb6dc4415"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\selection.json",
+      "bytes": 9123,
+      "sha256": "9a49b2ee59f8d5210cbfef6ffeddac022b7b6c9394eaf25b90578599ce949d03",
+      "claimed": "9a49b2ee59f8d5210cbfef6ffeddac022b7b6c9394eaf25b90578599ce949d03"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\strata.py",
+      "bytes": 4807,
+      "sha256": "f39c34a320375803cba810f420af779fb10c9ee8c12111565937f7953a75f90b",
+      "claimed": "f39c34a320375803cba810f420af779fb10c9ee8c12111565937f7953a75f90b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\target-reviews.json",
+      "bytes": 5816,
+      "sha256": "e5e893e854a9c7e340fa80fe84abb2da19e18bc49d856a1f4174428290d39477",
+      "claimed": "e5e893e854a9c7e340fa80fe84abb2da19e18bc49d856a1f4174428290d39477"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\lumbar-definitive-cuts.hmc",
+      "bytes": 18477216,
+      "sha256": "bb43e759d99d4e410eb790e6c505c1ef0cd13be7664737e7e2ceb6f637e81d35"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-enucleated-l2-l3\\enucleated.hmc",
+      "bytes": 681572,
+      "sha256": "d27fd276953bde35840f89aab2b95cb7328f17e1d4c2b9f5d2166f319bf6d0f5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-intact-l2-l3\\intact.hmc",
+      "bytes": 595548,
+      "sha256": "22d26d063dd040e5bd336635bbe0d2fe8482a1f8fa06538f4224c9554677ee82"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\registered-apposed-pair.hmc",
+      "bytes": 910816,
+      "sha256": "bad95415e9a4b1f5db5c9cf1a6e76a006c7a28ab40d07c901903ba2a32f66d2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-nucleus-l2-l3\\nucleus.hmc",
+      "bytes": 103710,
+      "sha256": "4b0544e5a551bd8fe3010bb46945fedb5eb7a73e6f7899cfc26969fb24b0831f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-cortical-facet-source\\registered-cortical-facet-sources.hmc",
+      "bytes": 603309,
+      "sha256": "0530bdb0a33d3b98b4a935986bdb465cf7f09b6e2d408879ccb178ebf781d293"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-apposed\\lumbar-native-view-plates.hmc",
+      "bytes": 1661976,
+      "sha256": "0d143745632ea54edc4994d0c2600acf5d6e925a7371a33704c9ff1cfd52b081"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-whole\\lumbar-native-view-plates.hmc",
+      "bytes": 1137692,
+      "sha256": "027bd0eb90c66da103e7b0c3aa2a52f86daa4900414b7eede3d1abab6784a954"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-enucleated-l1-l2\\enucleated.hmc",
+      "bytes": 628329,
+      "sha256": "6c6824bd0a930514e39371ba66d322240188316d3ec060d8b8fa882e4b154f9a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-enucleated-l2-l3\\enucleated.hmc",
+      "bytes": 632421,
+      "sha256": "5c47cafb0fe7774254c795d84f219f56a0f5ba94d7f0598d03d5f26225284ca6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-enucleated-l3-l4\\enucleated.hmc",
+      "bytes": 673386,
+      "sha256": "2c696e0db49d5226827dfcb901ad2d055e88d75c423ff47e944ab1e1baf3033e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-enucleated-l4-l5\\enucleated.hmc",
+      "bytes": 648804,
+      "sha256": "be0816c76847c098b8df140737ca970c91d1f471ec08faa19b4428984ed669c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-enucleated-l5-s1\\enucleated.hmc",
+      "bytes": 636520,
+      "sha256": "bcb16645e1c69c6e95d29f18dbe5daebb3227684f493526cd02340423c88b16b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-disc-cuts-initial\\lumbar-definitive-cuts.hmc",
+      "bytes": 10130339,
+      "sha256": "3bfb56372c495d0af23362e030073da10f77f7a7c7528627bd91c62c24c2a3d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l1-l2\\enucleated.hmc",
+      "bytes": 628330,
+      "sha256": "974918543ce5867d8d5e18f526540bb06ba0810a9f58457b49422ff8a1fad69f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l2-l3\\enucleated.hmc",
+      "bytes": 632425,
+      "sha256": "71152bcd6c08d2fc3b4f4ffed8fdb2658a44c1ab2d22011379da32c665acf3d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l3-l4\\enucleated.hmc",
+      "bytes": 673381,
+      "sha256": "aacebd4113114ced9a5e33d3cf1c5b30bcd8acf9f023ed4e1d9bf4cf27161fea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l4-l5\\enucleated.hmc",
+      "bytes": 648805,
+      "sha256": "3c705ae76a1a967c522033052981b30cb68ee4f3e8b836ca78786a27536a9a7d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l5-s1\\enucleated.hmc",
+      "bytes": 628327,
+      "sha256": "aa07b21f89963c5fb01daf14fc713bd737ea3ecca0aa9324cab4224c1782f01c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-gross\\gross.hmc",
+      "bytes": 955642,
+      "sha256": "01a6cee9cbebd0ada7b94778a24549595544ff1b6056740104f3538c1e2d58e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-gross-apposed\\gross-apposed.hmc",
+      "bytes": 2148067,
+      "sha256": "248234a8ab1e14c4f04b702ff58a65748ad531df9cf2f38e75d23391f0b7d21b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-gross-material\\gross-material.hmc",
+      "bytes": 2062053,
+      "sha256": "57def2bb6fb77d307d82871838f5883d97828913c11d260655e7d1cc4bfa7888"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-intact-l1-l2\\intact.hmc",
+      "bytes": 542305,
+      "sha256": "25af0120819425dbcacaf74db9c107fe28b6e8720012b449d8b6b2038af9926a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-intact-l2-l3\\intact.hmc",
+      "bytes": 542305,
+      "sha256": "4749f7a224cdf878623f8d33287ffd7a7d982166cad152cec8ead70579de0dbb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-intact-l3-l4\\intact.hmc",
+      "bytes": 587359,
+      "sha256": "1f6724c2779667b05fb016494d38829e805dc44b1d06264bf123a11baeaac7c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-intact-l4-l5\\intact.hmc",
+      "bytes": 558691,
+      "sha256": "8e456878c2a0fb9e1ea4363394cadfe3c9f92d8bc8b3cd76d64185c41ba2a195"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-intact-l5-s1\\intact.hmc",
+      "bytes": 542299,
+      "sha256": "f277491620a31b4e978e5331e2723380e2119f80400407fd0482e957d7536e9a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-nucleus-l1-l2\\nucleus.hmc",
+      "bytes": 103712,
+      "sha256": "b9d261831c3709b5b0a6dffe53fe860326236033912057ad80d6db688739dada"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-nucleus-l2-l3\\nucleus.hmc",
+      "bytes": 103709,
+      "sha256": "456cf628ffad67b9f18925994a6610829a17d4ed1800c30e2756b02107d6f012"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-nucleus-l3-l4\\nucleus.hmc",
+      "bytes": 103711,
+      "sha256": "ef52246934fd6affc2a49b9eb0850e367e5addabe79a2bd8f0296548eabb25c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-nucleus-l4-l5\\nucleus.hmc",
+      "bytes": 103712,
+      "sha256": "839c40cd728549904a691a10bb8508ac54ecdbff873912d2e516451c7147144b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-nucleus-l5-s1\\nucleus.hmc",
+      "bytes": 103719,
+      "sha256": "0a8b1f17d57831c852e38c41492e36f7ccb575c5f5fee8b098bddc9927a24dd0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-whole\\whole.hmc",
+      "bytes": 1705758,
+      "sha256": "996ba5f34a778c3fef57b5d029d0e71c5abf8633444a6a218dccddeb498bb4a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-whole-apposed\\whole-apposed.hmc",
+      "bytes": 2373266,
+      "sha256": "140765564a120a9fc57b3c12c66cc52d3694af5de6b5c8dd16a4954b79052314"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-whole-material\\whole-material.hmc",
+      "bytes": 2299540,
+      "sha256": "0efd8303198d84bde9a510a866dc781c15583d06a946a8e924191c4c52dfdc5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foramen-boundary-fitted-left\\regional-foramen-tissue.hmc",
+      "bytes": 550473,
+      "sha256": "889620ca479a510f857c77c59110612e0bc742d4885ae678513e71f11c0a5656"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foramen-boundary-fitted-right\\regional-foramen-tissue.hmc",
+      "bytes": 550478,
+      "sha256": "3d1ab5d6d43bf867ae1898334ef8d29d9b48110b32d8801227f00c2f8309f072"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foramen-boundary-left\\regional-foramen-tissue.hmc",
+      "bytes": 534091,
+      "sha256": "b9dd0844c79977ed50b8f5b3f588c76b2fa63f1181fcc69919f09d778c7529a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foramen-boundary-right\\regional-foramen-tissue.hmc",
+      "bytes": 534102,
+      "sha256": "70887464b68dc0ffecbd7ea25a6139b536ce40dd1cc5969832e290a5fdd04d68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foraminal-contact-margin-trial\\actual-ligament-contact-geometry.hmc",
+      "bytes": 890463,
+      "sha256": "a28366ea7e8f1cb36861f415d0115f12218a7cb55caf0f36dd192e47e50e3d2e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-gross\\gross.hmc",
+      "bytes": 955652,
+      "sha256": "6720969158c47b6cdf94fb66defb2946fa027178f5061b4f6fec3660d677072b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-intact-l1-l2\\intact.hmc",
+      "bytes": 542300,
+      "sha256": "73604047ce856e12915c06427cded0021b28ca69b6052d33bb1b8b64a330b9a2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-intact-l2-l3\\intact.hmc",
+      "bytes": 546394,
+      "sha256": "a2cdf4a4285a30d83184e993f04192169dd7f45e65959fea9358e6b97baac585"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-intact-l3-l4\\intact.hmc",
+      "bytes": 587363,
+      "sha256": "0d47bd76cd3fbf4189927f775bf7740a3ccb73020a3f9e93fbf24edb165788ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-intact-l4-l5\\intact.hmc",
+      "bytes": 558690,
+      "sha256": "fc6d3890ed993d79987117e87091784b9faac1fa6a21b5beea73974c9401faac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-intact-l5-s1\\intact.hmc",
+      "bytes": 554599,
+      "sha256": "a0a14c57ea52ef4418991c406fbd768ea75292cc9acbcad0bb52bde5524369d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-l3-canal\\l3-canal.hmc",
+      "bytes": 534098,
+      "sha256": "2c5ad17661aaceccdc64af4d4f0b0c0494409182affd38df4af4b8f7c0c8ec69"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-l3-cut\\l3-axial-cut.hmc",
+      "bytes": 514370,
+      "sha256": "cad9b8c462b3c9cd3f4a7a6d03a6576e52138a49ff27729bae65cc0a6852abf5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-nucleus-l1-l2\\nucleus.hmc",
+      "bytes": 103715,
+      "sha256": "2a2bc846887b19b318c27cf6a90c264c638e66fa177bf9b1b0ecb743bc8af323"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-nucleus-l2-l3\\nucleus.hmc",
+      "bytes": 103714,
+      "sha256": "1b32f5d66fe8edcdbc5cc863e6560e30e1af22370e83d7a9d669340a344d100a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-nucleus-l3-l4\\nucleus.hmc",
+      "bytes": 103712,
+      "sha256": "e9f7e3094c14ce5580cf95da9a5b7fcead5c63a259715b6bdcc75863d9819f76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-nucleus-l4-l5\\nucleus.hmc",
+      "bytes": 103718,
+      "sha256": "57f3ce4715db1b313533cda1d51844451c9c14c11e90dbb8681e1691ef8305e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-nucleus-l5-s1\\nucleus.hmc",
+      "bytes": 103713,
+      "sha256": "d3f848c3f0880a03ad600eb2c9e78c43ddbff85e82d586b87d415f9b2930bdd2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l1-l2\\disc-intact-optic.hmc",
+      "bytes": 2127355,
+      "sha256": "5876f115e693ef9f902618e161dffa01cd59858927b5ffeb3ab771fc79548234"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l2-l3\\disc-intact-optic.hmc",
+      "bytes": 2176509,
+      "sha256": "edee5199e81d7ef3ae56d0f07f525e4c9ba9a710d6aab464e609f08607ca8b04"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l3-l4\\disc-intact-optic.hmc",
+      "bytes": 2172409,
+      "sha256": "9b7c05e4e4a222b256c52858be1135a547acfc2449b3e185ca008749d7649f53"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l4-l5\\disc-intact-optic.hmc",
+      "bytes": 2143735,
+      "sha256": "5f58d206e98b68bb789c2a9042ab06e60f5cd25d2a655b389b2cca0eea350d78"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-apposed-l5-s1\\disc-intact-optic.hmc",
+      "bytes": 2127350,
+      "sha256": "a72d90fbc2a11af1e3737b5ee4f2c09b9dc6303ce4675c4ba32115122b9e99e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-fit-l1-l2\\disc-intact-optic.hmc",
+      "bytes": 1468062,
+      "sha256": "c136756f5e4a2d620a1475534a92380a98a7e240a429780328986ff09a685328"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-fit-l2-l3\\disc-intact-optic.hmc",
+      "bytes": 1468058,
+      "sha256": "2567c2d1d06cbe267ab43b07612d4d3f2e6d72158e33f547c166956d5cd59b7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-fit-l3-l4\\disc-intact-optic.hmc",
+      "bytes": 1509016,
+      "sha256": "ddf41a0e7e0bb52de36cfdd9c36ae3b44054e770687a4616f73f03245922ceac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-fit-l4-l5\\disc-intact-optic.hmc",
+      "bytes": 1484442,
+      "sha256": "1aa5373b460ed604b50aec2cd081c4cb0ead5e7ced4b146f47fc492bab44c17a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-fit-l5-s1\\disc-intact-optic.hmc",
+      "bytes": 1468050,
+      "sha256": "bc85b0af1dc1d86fcaf24d3bf13d8aa362d3fc4887ae56df0a4cc1287490213d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-indexed-l1-l2\\disc-intact-optic.hmc",
+      "bytes": 2053622,
+      "sha256": "eadefd7f01f77f7cd6792c893467b6e301c157779088f0d1512e5938436a3bf0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-indexed-l2-l3\\disc-intact-optic.hmc",
+      "bytes": 2061820,
+      "sha256": "2160d3dbf014b3261a0e8292ee5f4e1fc0fd8807ede1d7113339d9a058d15bd0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-indexed-l3-l4\\disc-intact-optic.hmc",
+      "bytes": 2102774,
+      "sha256": "cf792fd779b115b7186a19192d0ea83632893dab717083a2ee0769ebc147d863"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-indexed-l4-l5\\disc-intact-optic.hmc",
+      "bytes": 2074110,
+      "sha256": "84904e6aa6244055115760fa388bb0fb8cbe56c8abea1f822ed4eac9f55e3c55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-indexed-l5-s1\\disc-intact-optic.hmc",
+      "bytes": 2061810,
+      "sha256": "018225cee7e76cc1992cf5a07bcb55ab0403fff14e4882928ab59fe56855ea89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-l1-l2\\disc-intact-optic.hmc",
+      "bytes": 1468054,
+      "sha256": "e3eed3d872b7e04037233c7d29d43c195be9fe115d311756a91bf15baa9e7fec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-l2-l3\\disc-intact-optic.hmc",
+      "bytes": 1468054,
+      "sha256": "e194b7a98449fa5286954438a353f0027bc441cfaa59c2b988371511233e2067"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-l3-l4\\disc-intact-optic.hmc",
+      "bytes": 1509015,
+      "sha256": "90cae35ac81f91f6dc16b07c656988f71f383c2efb83b984ab76d8facea58f1c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-l4-l5\\disc-intact-optic.hmc",
+      "bytes": 1484438,
+      "sha256": "95512f4a310be585cae00c7497ced360b2df5d6fe6bcc0c60d0210dbc9dfe100"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-l5-s1\\disc-intact-optic.hmc",
+      "bytes": 1476249,
+      "sha256": "f65d2dd3ad01dce053a5b788fdbb1250137cbb29086b1f66e07794953c8da845"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-osseous-source\\regional-osseous-sources.hmc",
+      "bytes": 599199,
+      "sha256": "6d2698b76cf426521f5371745bcaee4d7568d568e07299a75f8d1a21114e6d5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-osseous-source-basal-fit\\regional-osseous-sources.hmc",
+      "bytes": 599198,
+      "sha256": "8abb574e5e85081ea51cdeb9ddf98f1fd6a26d1caf993a1b06b95c8fabaf17ef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-region-foramen\\foramen.hmc",
+      "bytes": 706134,
+      "sha256": "a6f0a1d7428e7f40342a7758344390bf5ef460892fd7a8e34c350fa1eecdfb27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-region-foramen-fit\\foramen.hmc",
+      "bytes": 706127,
+      "sha256": "cfdc58e831c57e05ad47afdf37d3d8734be09eabc6e346d86cb043e1aede68ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-region-l2-apposed\\l2.hmc",
+      "bytes": 530000,
+      "sha256": "db301e8e8bcb96de2f1578eccef58d14d67b7ea9d3cbc15817ee5a52ab2422be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-region-l2-cortical\\l2.hmc",
+      "bytes": 517708,
+      "sha256": "0c2254b96fae3f8c28e9637642c98156af2f696abc8ec9c90cacf7f03f051dcc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-region-l3-apposed\\l3.hmc",
+      "bytes": 525903,
+      "sha256": "abd6c724756f77f8f2115466f069060cac6e079e66282d2ef479bc15de0a5d9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-region-l3-cortical\\l3.hmc",
+      "bytes": 517695,
+      "sha256": "2709386a75e59df2293fe808e2baeb1d0a3d5cef1da7b381845838589b8dab5c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-regional-cuts-apposed\\native-regional-cuts.hmc",
+      "bytes": 2170889,
+      "sha256": "7a567370197d0775d53be15bf1a5fb726ae5cef28dd652de81c503ca1d5bf438"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-regional-cuts-fit\\native-regional-cuts.hmc",
+      "bytes": 2154496,
+      "sha256": "e67a9d59c474fd839dc9cc16378d56e4515176933bc58b7cf0405de158d189dc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-whole\\whole.hmc",
+      "bytes": 1705752,
+      "sha256": "aede6f015840cd3ab4e1f175bb30d94567b06c0a0e5d4fd61d1893569187255f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foraminal-contact-margin-trial\\cut\\actual-contact-cutmarks.hmc",
+      "bytes": 6720593,
+      "sha256": "1dfc83d5371b634990a721d7d3c7aa310c72d6870711f2fdfc9ed2b6e0eb6009"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foramen-boundary-right\\cut\\foraminal-oblique.hmc",
+      "bytes": 502134,
+      "sha256": "f2a118bdfaf45f04b744d31d9c56fccda2a8eb6fbd25416f55e62708365a3588"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foramen-boundary-left\\cut\\foraminal-oblique.hmc",
+      "bytes": 502134,
+      "sha256": "e36a0fecc47e39628be2f8e604a81f9fba00a9a03c1e8061026d88b76c298844"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foramen-boundary-fitted-right\\cut\\foraminal-oblique.hmc",
+      "bytes": 518515,
+      "sha256": "eb225df2c718e93c0a2d3fa763d61fdea74334e0b124d782603204856e609cf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foramen-boundary-fitted-left\\cut\\foraminal-oblique.hmc",
+      "bytes": 518514,
+      "sha256": "45e6292de3616a2bd3529364b14a83f97919d7500ad92f694713d499c3fc7502"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\native-apposed-pair-sections.hmc",
+      "bytes": 8596022,
+      "sha256": "cd8e1e72592e5b15c47d317f48abda5fe77f5a8401350c8ebee14bc701f17fbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-whole\\export\\female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2.10d",
+      "bytes": 631232,
+      "sha256": "763fcfd2ed78670b504278352b718916ce7a224e6d76f085ca2f10636f962e6e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-regional-cuts-fit\\export\\native-reference-0.10d",
+      "bytes": 237568,
+      "sha256": "954779290bbc4b2079f5ff7e0c88300dbc8a65b408925fadb42beaa461b83b33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-regional-cuts-fit\\export\\native-reference-1.10d",
+      "bytes": 236992,
+      "sha256": "1e53d0fe73766bfac83790bbc5f6ce3b0834d05dc9e19cbe793db4cb092570ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-regional-cuts-fit\\export\\native-reference-2.10d",
+      "bytes": 289920,
+      "sha256": "97a8686e586cebd0ae6e58a528b931c7d6e1a1a64e56b39186aed766a97c484e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-regional-cuts-fit\\export\\native-reference-3.10d",
+      "bytes": 289920,
+      "sha256": "97a8686e586cebd0ae6e58a528b931c7d6e1a1a64e56b39186aed766a97c484e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-regional-cuts-apposed\\export\\native-reference-0.10d",
+      "bytes": 238720,
+      "sha256": "d8427216ebc3c80eb045973dc1375ce097567418cae39cb5dafe613989584903"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-regional-cuts-apposed\\export\\native-reference-1.10d",
+      "bytes": 240448,
+      "sha256": "4c70f0d7b67066e202744662494f4d20f943a547565a1df8638d675a4171acd0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-regional-cuts-apposed\\export\\native-reference-2.10d",
+      "bytes": 289920,
+      "sha256": "97a8686e586cebd0ae6e58a528b931c7d6e1a1a64e56b39186aed766a97c484e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-regional-cuts-apposed\\export\\native-reference-3.10d",
+      "bytes": 289920,
+      "sha256": "97a8686e586cebd0ae6e58a528b931c7d6e1a1a64e56b39186aed766a97c484e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-region-l3-cortical\\export\\l3-section-source.10d",
+      "bytes": 237568,
+      "sha256": "954779290bbc4b2079f5ff7e0c88300dbc8a65b408925fadb42beaa461b83b33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-region-l2-cortical\\export\\l2-section-source.10d",
+      "bytes": 236992,
+      "sha256": "1e53d0fe73766bfac83790bbc5f6ce3b0834d05dc9e19cbe793db4cb092570ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-region-foramen\\export\\foramen-section-source.10d",
+      "bytes": 289920,
+      "sha256": "a24a53fef7c0b6a865801aaa5c3c25f2f2a715276245a83928d504664926fa20"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-osseous-source-basal-fit\\export\\l1-registered-native-vertebra.10d",
+      "bytes": 37760,
+      "sha256": "b610ca05c4fee9a5d95af30131f0e35c5a8f2f854f926088845c5d701d715aaa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-osseous-source-basal-fit\\export\\l2-registered-native-vertebra.10d",
+      "bytes": 37760,
+      "sha256": "261014c610c75c2f08e911cb65a4b8cd21db46167807120787cad9027500c3f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-osseous-source-basal-fit\\export\\l3-registered-native-vertebra.10d",
+      "bytes": 38272,
+      "sha256": "e8ac99cc8476412ffd40b2603693c66c494141d9c5b29cbc1243405b84be5032"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-osseous-source-basal-fit\\export\\l4-registered-native-vertebra.10d",
+      "bytes": 39104,
+      "sha256": "a748770d1a7e216db407b91fafcefb52727396794ddf990d95f170cf92d6976c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-osseous-source-basal-fit\\export\\l5-registered-native-vertebra.10d",
+      "bytes": 40192,
+      "sha256": "77f74646c4286d98a205123f1811c757420d532ed5a5a2bcc21301421c606759"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-osseous-source-basal-fit\\export\\s1-registered-native-vertebra.10d",
+      "bytes": 18752,
+      "sha256": "346d8c0801730f7f2bed2dda8c864d31079d9fe84a61f9d0f3bead781d15b8fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-osseous-source\\export\\l1-registered-native-vertebra.10d",
+      "bytes": 37760,
+      "sha256": "b610ca05c4fee9a5d95af30131f0e35c5a8f2f854f926088845c5d701d715aaa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-osseous-source\\export\\l2-registered-native-vertebra.10d",
+      "bytes": 37760,
+      "sha256": "261014c610c75c2f08e911cb65a4b8cd21db46167807120787cad9027500c3f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-osseous-source\\export\\l3-registered-native-vertebra.10d",
+      "bytes": 38272,
+      "sha256": "e8ac99cc8476412ffd40b2603693c66c494141d9c5b29cbc1243405b84be5032"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-osseous-source\\export\\l4-registered-native-vertebra.10d",
+      "bytes": 39104,
+      "sha256": "a748770d1a7e216db407b91fafcefb52727396794ddf990d95f170cf92d6976c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-osseous-source\\export\\l5-registered-native-vertebra.10d",
+      "bytes": 40192,
+      "sha256": "77f74646c4286d98a205123f1811c757420d532ed5a5a2bcc21301421c606759"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-osseous-source\\export\\s1-registered-native-vertebra.10d",
+      "bytes": 18752,
+      "sha256": "1cfcf28275b9edc2cb9da2775e92270be8d66cc1e09bb91f53c5c0e1605ecba1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-l5-s1\\export\\l5-s1-whole-with-local-intact-optic.10d",
+      "bytes": 481536,
+      "sha256": "889eaf06cf75a6310791ed28d6879d0eedcfe1ece908e1dae44d48a131c29819"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-l4-l5\\export\\l4-l5-whole-with-local-intact-optic.10d",
+      "bytes": 483840,
+      "sha256": "bc6a670d8694b3f9049775648813d5cbfcbc105d1f2d22ebe09e36b4fc257b9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-l3-l4\\export\\l3-l4-whole-with-local-intact-optic.10d",
+      "bytes": 498816,
+      "sha256": "7b39fbaf229d07794d93b3555707f244a78669ce867fc6f89b208bececd873e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-l2-l3\\export\\l2-l3-whole-with-local-intact-optic.10d",
+      "bytes": 478080,
+      "sha256": "fb4f645437327e8b301173b805046eaa52ddbaa270e70805a5ecac763b8c944e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-l1-l2\\export\\l1-l2-whole-with-local-intact-optic.10d",
+      "bytes": 476928,
+      "sha256": "e9297d747ea5be257748357ad8ab32c0c147eb9cb45641fad4a51e32b910ba14"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-indexed-l5-s1\\export\\l5-s1-whole-with-local-intact-optic.10d",
+      "bytes": 729536,
+      "sha256": "f3b20df6006732779e88c99a38bf26de35a83f92bd4f52478411b4668ec573cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-indexed-l4-l5\\export\\l4-l5-whole-with-local-intact-optic.10d",
+      "bytes": 736448,
+      "sha256": "bf961f87f3717e79dd03f4c6616533f12baa304e3f7baf1eda582225166db913"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-indexed-l3-l4\\export\\l3-l4-whole-with-local-intact-optic.10d",
+      "bytes": 751424,
+      "sha256": "814ef4628aa96b784195257c34a2f7748f312a3256781494b4946af0339a264d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-indexed-l2-l3\\export\\l2-l3-whole-with-local-intact-optic.10d",
+      "bytes": 729536,
+      "sha256": "68f7ad877da88af96f4187b9b2f53780230074a31d9273ee59582cf745604983"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-indexed-l1-l2\\export\\l1-l2-whole-with-local-intact-optic.10d",
+      "bytes": 728384,
+      "sha256": "74515a2dc25ce1524f38f28e9cf2a21d0c273f4593af82e047ac8da2abc400f4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-fit-l5-s1\\export\\l5-s1-whole-with-local-intact-optic.10d",
+      "bytes": 476928,
+      "sha256": "fbb07a67b52e04138519a2c7d66ef89062197472c2ce3dab0e54fda59e24aeb6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-fit-l4-l5\\export\\l4-l5-whole-with-local-intact-optic.10d",
+      "bytes": 483840,
+      "sha256": "81e9d8da56feafcdcf5c19d17eb7ad724a7fadbc5e73dc17a627b9eaedd5f051"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-fit-l3-l4\\export\\l3-l4-whole-with-local-intact-optic.10d",
+      "bytes": 498816,
+      "sha256": "8c55db883d765a2a0e3876034acaaad9ebb3ec9d78a3273ebcddb46c49c2be75"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-fit-l2-l3\\export\\l2-l3-whole-with-local-intact-optic.10d",
+      "bytes": 476928,
+      "sha256": "358db12d88c3fb8542383db027de4f2ba92916da52e39eff8dc4ad321f714eb5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-optic-fit-l1-l2\\export\\l1-l2-whole-with-local-intact-optic.10d",
+      "bytes": 475776,
+      "sha256": "8ae4d3f7c7d899d1be4f3abee38f955365255f6e5b7e64a4bcf06fb6bb19247e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-nucleus-l5-s1\\export\\l5-s1-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "398fa10b242d9985afd57a7f04e06f7058197e1256a43300dd4e577c34c25bb7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-nucleus-l4-l5\\export\\l4-l5-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "f519028562bb8c87182dd500d58efa39e44e4f2ef27679327f8ce086b587a45a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-nucleus-l3-l4\\export\\l3-l4-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "f622d5ecb6d12c04447e5758242ec784dcdcd99a94e1de5b05e897fb06663637"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-nucleus-l2-l3\\export\\l2-l3-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "9287eddc546b6b4cb6c7fd368a4c76034d9681ea6ae60b2ca73ca7aabc1f4c4d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-nucleus-l1-l2\\export\\l1-l2-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "52de3767c830b048f502eb6f34c1f66fccc24b08a3cae0998f8e63e864785d11"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-l3-cut\\export\\l3-source.10d",
+      "bytes": 244480,
+      "sha256": "2c26e86aead366a408a011d653b7da2f10cd44b7cad189bc737377da1c0dae79"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-l3-canal\\export\\l3_canal-section-source.10d",
+      "bytes": 244480,
+      "sha256": "2c26e86aead366a408a011d653b7da2f10cd44b7cad189bc737377da1c0dae79"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-intact-l5-s1\\export\\l5-s1-intact-section-source.10d",
+      "bytes": 246080,
+      "sha256": "1beb85f7bc19a24105889a1089cdff4e6c1b6fb4a2ae37b1247c7ae072ef925b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-intact-l4-l5\\export\\l4-l5-intact-section-source.10d",
+      "bytes": 248384,
+      "sha256": "4be4b1514224158c1231490debf04334252fdd68dc38e92f262f52181f3d4a04"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-intact-l3-l4\\export\\l3-l4-intact-section-source.10d",
+      "bytes": 263360,
+      "sha256": "dde5cb65913f888dac10aefe89166c304a45d9b0172b53b89b34fe249ba1c728"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-intact-l2-l3\\export\\l2-l3-intact-section-source.10d",
+      "bytes": 242624,
+      "sha256": "a4cd629102f45c0c00dd6edc4b7db4ef15c6265b79cd739d109fa8de01248836"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-intact-l1-l2\\export\\l1-l2-intact-section-source.10d",
+      "bytes": 241472,
+      "sha256": "e4acb29586c87959ce86bf3edba8dd54609df5e9b1ab6092c410addea5c40dbc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-gross\\export\\gross-lumbar-reference.10d",
+      "bytes": 256832,
+      "sha256": "a554790d8399f5d05a9e3f51ebb2cfb55f216494f24b631a8f5d22fcdcc3501a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foraminal-contact-margin-trial\\export\\contact_trial-section-source.10d",
+      "bytes": 331392,
+      "sha256": "0ca84a7be02a62c569ccbc5d15336c23817397e5a9bd9fdeef834b8030f69985"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foraminal-contact-margin-trial\\cut\\export\\native-reference-0.10d",
+      "bytes": 331392,
+      "sha256": "0ca84a7be02a62c569ccbc5d15336c23817397e5a9bd9fdeef834b8030f69985"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foraminal-contact-margin-trial\\cut\\export\\native-reference-1.10d",
+      "bytes": 331392,
+      "sha256": "0ca84a7be02a62c569ccbc5d15336c23817397e5a9bd9fdeef834b8030f69985"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foraminal-contact-margin-trial\\cut\\export\\native-reference-2.10d",
+      "bytes": 331392,
+      "sha256": "0ca84a7be02a62c569ccbc5d15336c23817397e5a9bd9fdeef834b8030f69985"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foraminal-contact-margin-trial\\cut\\export\\native-reference-3.10d",
+      "bytes": 331392,
+      "sha256": "0ca84a7be02a62c569ccbc5d15336c23817397e5a9bd9fdeef834b8030f69985"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foraminal-contact-margin-trial\\cut\\export\\native-reference-4.10d",
+      "bytes": 331392,
+      "sha256": "0ca84a7be02a62c569ccbc5d15336c23817397e5a9bd9fdeef834b8030f69985"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foraminal-contact-margin-trial\\cut\\export\\native-reference-5.10d",
+      "bytes": 331392,
+      "sha256": "0ca84a7be02a62c569ccbc5d15336c23817397e5a9bd9fdeef834b8030f69985"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foraminal-contact-margin-trial\\cut\\export\\native-reference-6.10d",
+      "bytes": 331392,
+      "sha256": "0ca84a7be02a62c569ccbc5d15336c23817397e5a9bd9fdeef834b8030f69985"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foraminal-contact-margin-trial\\cut\\export\\native-reference-7.10d",
+      "bytes": 331392,
+      "sha256": "0ca84a7be02a62c569ccbc5d15336c23817397e5a9bd9fdeef834b8030f69985"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foraminal-contact-margin-trial\\cut\\export\\native-reference-8.10d",
+      "bytes": 331392,
+      "sha256": "0ca84a7be02a62c569ccbc5d15336c23817397e5a9bd9fdeef834b8030f69985"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foraminal-contact-margin-trial\\cut\\export\\native-reference-9.10d",
+      "bytes": 331392,
+      "sha256": "0ca84a7be02a62c569ccbc5d15336c23817397e5a9bd9fdeef834b8030f69985"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foramen-boundary-right\\export\\right-section-source.10d",
+      "bytes": 241216,
+      "sha256": "bd953cdadc67a4fde020eabcf7caedf19301329122f366d0bf827b57548f1ac4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foramen-boundary-right\\cut\\export\\native-reference-0.10d",
+      "bytes": 241216,
+      "sha256": "bd953cdadc67a4fde020eabcf7caedf19301329122f366d0bf827b57548f1ac4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foramen-boundary-left\\export\\left-section-source.10d",
+      "bytes": 241216,
+      "sha256": "90608e2af5fc3f8e5a9cc41941d6158d7fc8673bb1932f6818bb6ac9b9d4f810"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foramen-boundary-left\\cut\\export\\native-reference-0.10d",
+      "bytes": 241216,
+      "sha256": "90608e2af5fc3f8e5a9cc41941d6158d7fc8673bb1932f6818bb6ac9b9d4f810"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foramen-boundary-fitted-right\\export\\right-section-source.10d",
+      "bytes": 248128,
+      "sha256": "b8ba6ab4fd0bdd4f407e296b9c5b7542e5ac5d1bcbe116c40d50206450ca8f8e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foramen-boundary-fitted-right\\cut\\export\\native-reference-0.10d",
+      "bytes": 248128,
+      "sha256": "b8ba6ab4fd0bdd4f407e296b9c5b7542e5ac5d1bcbe116c40d50206450ca8f8e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foramen-boundary-fitted-left\\export\\left-section-source.10d",
+      "bytes": 248128,
+      "sha256": "a2a288571abc55a4a27fa8b3b68c5ecdd75dfe96b5a761558d880930c6420492"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-foramen-boundary-fitted-left\\cut\\export\\native-reference-0.10d",
+      "bytes": 248128,
+      "sha256": "a2a288571abc55a4a27fa8b3b68c5ecdd75dfe96b5a761558d880930c6420492"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-whole-material\\export\\female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2.10d",
+      "bytes": 886080,
+      "sha256": "4dd3409b022d8f37162499a1ac3c07cee0324da4cc132b307f530dd4b4646151"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-whole\\export\\female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2.10d",
+      "bytes": 631232,
+      "sha256": "3c9e7e6d8aca8c70567233aea16b5e82541fde56530bbb80c207aec07cd55158"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-nucleus-l2-l3\\export\\l2-l3-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "71992d2d9645e8ebca9be6b3410d0c7b3a33f643c540602b8cdd44b406e46674"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-intact-l2-l3\\export\\l2-l3-intact-section-source.10d",
+      "bytes": 241472,
+      "sha256": "0ade42acfb2de001f16a24af90e79b646d6680a1e6ca3f0a2f965d67dfe64ed0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-gross-material\\export\\gross-material-lumbar-reference.10d",
+      "bytes": 509632,
+      "sha256": "ce80641656de5c3d5fdec30469c039569de392e0d1ac9a3552c11040a7a8aa0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-gross-material\\export\\native-tissue-material-reference.10d",
+      "bytes": 509632,
+      "sha256": "ce80641656de5c3d5fdec30469c039569de392e0d1ac9a3552c11040a7a8aa0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-gross-apposed\\export\\native-tissue-material-reference.10d",
+      "bytes": 528384,
+      "sha256": "790ff3b16001f29f68c81bb73a8ec9246c969117bf9e6ebb6e4b4c067f5e2a5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-gross\\export\\gross-lumbar-reference.10d",
+      "bytes": 256832,
+      "sha256": "094fd99334bd06d8a66bb83b07c82d9d0ec2554252c56b41bf8debbf5e942ec3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-enucleated-l2-l3\\export\\l2-l3-enucleated-section-source.10d",
+      "bytes": 259904,
+      "sha256": "6c7944efb7e257c89d7114417ed88682cfc72b1dbf1eee883e1c7604f1b77749"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-disc-cuts-initial\\export\\native-reference-0.10d",
+      "bytes": 240320,
+      "sha256": "c46115b50bd2b341bb9869a0323778c527254bc38a67c16164950527e5f0e3a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-disc-cuts-initial\\export\\native-reference-1.10d",
+      "bytes": 258752,
+      "sha256": "825f1f4ec2376b0738b4ec7427362945dcb45beb566fb15442555cd6f041b7d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-disc-cuts-initial\\export\\native-reference-10.10d",
+      "bytes": 266816,
+      "sha256": "3e966d3fe8e323f3b692c05e21056a3189f11d5b4a70afbd8c18e05f552a3bd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-disc-cuts-initial\\export\\native-reference-11.10d",
+      "bytes": 483840,
+      "sha256": "81e9d8da56feafcdcf5c19d17eb7ad724a7fadbc5e73dc17a627b9eaedd5f051"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-disc-cuts-initial\\export\\native-reference-12.10d",
+      "bytes": 241472,
+      "sha256": "62a79e567d5c1ef13fa8dab2005236f9fdafa926a3d0944f5103fa03164fbf76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-disc-cuts-initial\\export\\native-reference-13.10d",
+      "bytes": 259904,
+      "sha256": "825116534f514919b1c2a194f79902fc4ca2b16d0aa7e1a926fd6b93b94a21a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-disc-cuts-initial\\export\\native-reference-14.10d",
+      "bytes": 476928,
+      "sha256": "fbb07a67b52e04138519a2c7d66ef89062197472c2ce3dab0e54fda59e24aeb6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-disc-cuts-initial\\export\\native-reference-2.10d",
+      "bytes": 475776,
+      "sha256": "8ae4d3f7c7d899d1be4f3abee38f955365255f6e5b7e64a4bcf06fb6bb19247e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-disc-cuts-initial\\export\\native-reference-3.10d",
+      "bytes": 241472,
+      "sha256": "0ade42acfb2de001f16a24af90e79b646d6680a1e6ca3f0a2f965d67dfe64ed0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-disc-cuts-initial\\export\\native-reference-4.10d",
+      "bytes": 259904,
+      "sha256": "6c7944efb7e257c89d7114417ed88682cfc72b1dbf1eee883e1c7604f1b77749"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-disc-cuts-initial\\export\\native-reference-5.10d",
+      "bytes": 476928,
+      "sha256": "358db12d88c3fb8542383db027de4f2ba92916da52e39eff8dc4ad321f714eb5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-disc-cuts-initial\\export\\native-reference-6.10d",
+      "bytes": 263360,
+      "sha256": "f0e719e7a4a5a505687b033c51db339ece63e04b21cf330c4a85e7c55c0e43da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-disc-cuts-initial\\export\\native-reference-7.10d",
+      "bytes": 281792,
+      "sha256": "6fdb7f1610ec4f2d3aa22c9045afb0e5f699112b3691fd4275e5bb1fe8023929"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-disc-cuts-initial\\export\\native-reference-8.10d",
+      "bytes": 498816,
+      "sha256": "8c55db883d765a2a0e3876034acaaad9ebb3ec9d78a3273ebcddb46c49c2be75"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-fit-disc-cuts-initial\\export\\native-reference-9.10d",
+      "bytes": 248384,
+      "sha256": "d501d699e085f8f1e6cd71c9827484a2142be98c0844eed251477abdcca21a41"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-enucleated-l5-s1\\export\\l5-s1-enucleated-section-source.10d",
+      "bytes": 264512,
+      "sha256": "1493a3d8b522b2d955c1fdb8eb2263793fd33143c5336f0b53330dcae5d8e9fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-enucleated-l4-l5\\export\\l4-l5-enucleated-section-source.10d",
+      "bytes": 266816,
+      "sha256": "cb521b4aab7b536f484d0461e94766184d2583925f699601af2617a4676bc43e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-enucleated-l3-l4\\export\\l3-l4-enucleated-section-source.10d",
+      "bytes": 281792,
+      "sha256": "8d14f5d0b8b8390782fa988ea7b363aea26acb49efc09af69afaa8711aa8c284"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-enucleated-l2-l3\\export\\l2-l3-enucleated-section-source.10d",
+      "bytes": 261056,
+      "sha256": "a76727c4189f1d82391a06f76e3a018b882cad7cba073267519bcdd3f47eb1b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-enucleated-l1-l2\\export\\l1-l2-enucleated-section-source.10d",
+      "bytes": 259904,
+      "sha256": "064a23785be3f31f2c89ebfee9b53db4de4ba2ff1d7c7e98092dad7733c7312e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-whole\\export\\axial-l3-osseous-arch-display.10d",
+      "bytes": 155136,
+      "sha256": "5a22cf01d7d130b268a3e17d4834a63cd52ea651305d1c1e028c74e16ed446ec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-whole\\export\\coronal-pedicle-and-facet-registration.10d",
+      "bytes": 112640,
+      "sha256": "469d529d96b8374a1c9d1e92268d6c17a01ed63e8d3ea1a78d2441675b90ddd9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-display-whole\\export\\midsagittal-five-disc-registration.10d",
+      "bytes": 157504,
+      "sha256": "bc537c5df78bba154750ad1abf8fa334d724d86952fc5061713d1da6b9e6099a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-cortical-facet-source\\export\\l2-registered-native-vertebra.10d",
+      "bytes": 37760,
+      "sha256": "a3c006cd6c2731e75e1f50cc6ba0d51c7b95d0cdbe94b993a113aa1a327ca554"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-cortical-facet-source\\export\\l3-registered-native-vertebra.10d",
+      "bytes": 38272,
+      "sha256": "03ae5a66ee261fe8a57acdf3b2eb631a4ff7b455c12962988797cedba7d7b2d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\export\\native-reference-0.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\export\\native-reference-1.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\export\\native-reference-10.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\export\\native-reference-11.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\export\\native-reference-12.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\export\\native-reference-13.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\export\\native-reference-2.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\export\\native-reference-3.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\export\\native-reference-4.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\export\\native-reference-5.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\export\\native-reference-6.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\export\\native-reference-7.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\export\\native-reference-8.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-l2-l3\\cuts\\export\\native-reference-9.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-0.10d",
+      "bytes": 240320,
+      "sha256": "c46115b50bd2b341bb9869a0323778c527254bc38a67c16164950527e5f0e3a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-1.10d",
+      "bytes": 258752,
+      "sha256": "825f1f4ec2376b0738b4ec7427362945dcb45beb566fb15442555cd6f041b7d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-10.10d",
+      "bytes": 266816,
+      "sha256": "3e966d3fe8e323f3b692c05e21056a3189f11d5b4a70afbd8c18e05f552a3bd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-11.10d",
+      "bytes": 755264,
+      "sha256": "2a7db918917944b10b15ad139e882f87711736c5f2fbd032169d1eac8b40594f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-12.10d",
+      "bytes": 241472,
+      "sha256": "62a79e567d5c1ef13fa8dab2005236f9fdafa926a3d0944f5103fa03164fbf76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-13.10d",
+      "bytes": 259904,
+      "sha256": "825116534f514919b1c2a194f79902fc4ca2b16d0aa7e1a926fd6b93b94a21a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-14.10d",
+      "bytes": 748352,
+      "sha256": "b549dae512f48621cd5ec1c05691f86bbe07c3b03b7909e979675cadcb2aca9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-15.10d",
+      "bytes": 905664,
+      "sha256": "5dc62a1f8304b1bcb7f261f23b6e4513462420c5d0eebf970ebb6ccd22cf91a6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-16.10d",
+      "bytes": 905664,
+      "sha256": "5dc62a1f8304b1bcb7f261f23b6e4513462420c5d0eebf970ebb6ccd22cf91a6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-17.10d",
+      "bytes": 905664,
+      "sha256": "5dc62a1f8304b1bcb7f261f23b6e4513462420c5d0eebf970ebb6ccd22cf91a6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-2.10d",
+      "bytes": 747200,
+      "sha256": "f33d776dfc7853ca1d0cc158fe0e4aa3225e69a4f5483a93f4da7d9101d2d510"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-3.10d",
+      "bytes": 266816,
+      "sha256": "a70b00a86ab7b883bcd76c523c11bbade2136223206345ff1224a50c65d5f07a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-4.10d",
+      "bytes": 285248,
+      "sha256": "2e02fc29f148933b2b5039bf170637a4795a3fd23635778543eab91243b9d852"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-5.10d",
+      "bytes": 773696,
+      "sha256": "ddb72a16ca2101d243a09dfeea79739af343ae676d30b7d8dbe605c7ee172689"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-6.10d",
+      "bytes": 263360,
+      "sha256": "f0e719e7a4a5a505687b033c51db339ece63e04b21cf330c4a85e7c55c0e43da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-7.10d",
+      "bytes": 281792,
+      "sha256": "6fdb7f1610ec4f2d3aa22c9045afb0e5f699112b3691fd4275e5bb1fe8023929"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-8.10d",
+      "bytes": 770240,
+      "sha256": "e0927c94ca99d4f699ae231338851c93cba4610f97c5de02fcf847fcc58b7c2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\native-apposed-definitive-cuts\\export\\native-reference-9.10d",
+      "bytes": 248384,
+      "sha256": "d501d699e085f8f1e6cd71c9827484a2142be98c0844eed251477abdcca21a41"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\apposed_pair-section-source.10d",
+      "bytes": 302016,
+      "sha256": "f4413b1da92e2e8d95db30c87dc64094e1a4e10aa6219e8735b059a37e387539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2.10d",
+      "bytes": 905664,
+      "sha256": "5dc62a1f8304b1bcb7f261f23b6e4513462420c5d0eebf970ebb6ccd22cf91a6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\foramen-section-source.10d",
+      "bytes": 289920,
+      "sha256": "97a8686e586cebd0ae6e58a528b931c7d6e1a1a64e56b39186aed766a97c484e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l1-l2-enucleated-section-source.10d",
+      "bytes": 258752,
+      "sha256": "825f1f4ec2376b0738b4ec7427362945dcb45beb566fb15442555cd6f041b7d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l1-l2-intact-section-source.10d",
+      "bytes": 240320,
+      "sha256": "c46115b50bd2b341bb9869a0323778c527254bc38a67c16164950527e5f0e3a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l1-l2-whole-with-local-intact-optic.10d",
+      "bytes": 747200,
+      "sha256": "f33d776dfc7853ca1d0cc158fe0e4aa3225e69a4f5483a93f4da7d9101d2d510"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l2-l3-enucleated-section-source.10d",
+      "bytes": 285248,
+      "sha256": "2e02fc29f148933b2b5039bf170637a4795a3fd23635778543eab91243b9d852"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l2-l3-intact-section-source.10d",
+      "bytes": 266816,
+      "sha256": "a70b00a86ab7b883bcd76c523c11bbade2136223206345ff1224a50c65d5f07a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l2-l3-whole-with-local-intact-optic.10d",
+      "bytes": 773696,
+      "sha256": "ddb72a16ca2101d243a09dfeea79739af343ae676d30b7d8dbe605c7ee172689"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l2-section-source.10d",
+      "bytes": 240448,
+      "sha256": "4c70f0d7b67066e202744662494f4d20f943a547565a1df8638d675a4171acd0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l3-l4-enucleated-section-source.10d",
+      "bytes": 281792,
+      "sha256": "6fdb7f1610ec4f2d3aa22c9045afb0e5f699112b3691fd4275e5bb1fe8023929"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l3-l4-intact-section-source.10d",
+      "bytes": 263360,
+      "sha256": "f0e719e7a4a5a505687b033c51db339ece63e04b21cf330c4a85e7c55c0e43da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l3-l4-whole-with-local-intact-optic.10d",
+      "bytes": 770240,
+      "sha256": "e0927c94ca99d4f699ae231338851c93cba4610f97c5de02fcf847fcc58b7c2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l3-section-source.10d",
+      "bytes": 238720,
+      "sha256": "d8427216ebc3c80eb045973dc1375ce097567418cae39cb5dafe613989584903"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l4-l5-enucleated-section-source.10d",
+      "bytes": 266816,
+      "sha256": "3e966d3fe8e323f3b692c05e21056a3189f11d5b4a70afbd8c18e05f552a3bd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l4-l5-intact-section-source.10d",
+      "bytes": 248384,
+      "sha256": "d501d699e085f8f1e6cd71c9827484a2142be98c0844eed251477abdcca21a41"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l4-l5-whole-with-local-intact-optic.10d",
+      "bytes": 755264,
+      "sha256": "2a7db918917944b10b15ad139e882f87711736c5f2fbd032169d1eac8b40594f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l5-s1-enucleated-section-source.10d",
+      "bytes": 259904,
+      "sha256": "825116534f514919b1c2a194f79902fc4ca2b16d0aa7e1a926fd6b93b94a21a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l5-s1-intact-section-source.10d",
+      "bytes": 241472,
+      "sha256": "62a79e567d5c1ef13fa8dab2005236f9fdafa926a3d0944f5103fa03164fbf76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\l5-s1-whole-with-local-intact-optic.10d",
+      "bytes": 748352,
+      "sha256": "b549dae512f48621cd5ec1c05691f86bbe07c3b03b7909e979675cadcb2aca9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\registered-apposed-pair\\capsule_left.10d",
+      "bytes": 9088,
+      "sha256": "9580992c80d8486795b17caf3542d272b07f5787999722d60e261108bb0b6904"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\registered-apposed-pair\\capsule_right.10d",
+      "bytes": 9088,
+      "sha256": "165231424a13d053f22aa239519bff18b818bf3bf31500a37b34102e70efe856"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\registered-apposed-pair\\intact_l2_l3_disc.10d",
+      "bytes": 21504,
+      "sha256": "5136e1af0ea28c01849a3be1da69d244afe735838d36a032fd5b917829de56b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\registered-bones\\l1-registered-native-vertebra.10d",
+      "bytes": 37760,
+      "sha256": "2d8d76d2a639a66c8d89f1410d88edc284c4c76039d81023d16e5ab8b624ef2b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\registered-bones\\l2.10d",
+      "bytes": 37760,
+      "sha256": "7e357e401d24f7b558559b8914cfa696274f57d90547b825bf7017c037789470"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\registered-bones\\l3.10d",
+      "bytes": 38272,
+      "sha256": "fe867583b74a447b01057303deb276cf795b0b56372405c56395260a2baf7755"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\registered-bones\\l4-registered-native-vertebra.10d",
+      "bytes": 39104,
+      "sha256": "9b54d1195ee3d68576310e085cce17ae027f102cf1b8dd4ab7f3e84ff068b836"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\registered-bones\\l5-registered-native-vertebra.10d",
+      "bytes": 40192,
+      "sha256": "30a29b64ef95f6da1839eaf0c6b49a6dd64ef6d4c92a6d1a64e05ba46e8e0b8c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\registered-bones\\s1-registered-native-vertebra.10d",
+      "bytes": 18752,
+      "sha256": "346d8c0801730f7f2bed2dda8c864d31079d9fe84a61f9d0f3bead781d15b8fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\registered-filling-tissue\\l1-l2-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "308a47eba530dc3c94fa13d94463ca0f000ecfa6b662b2f5ff19da81e0429541"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\registered-filling-tissue\\l2-l3-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "d4c4ac9e22667f96d4146e8075aee7e780f233a62afde14f740dae0e7a5f4c5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\registered-filling-tissue\\l3-l4-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "39798a19a7ceaef69b6e62ec3b0911d07e52eb3dee9009adcdf0e0d2155f3f89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\registered-filling-tissue\\l4-l5-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "179c4850faa830658dd6674f5cafba2fc70f949d4b1b344af8fdab642b94e4a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\registered-filling-tissue\\l5-s1-nucleus-physical-solid.10d",
+      "bytes": 21504,
+      "sha256": "c3ec5d19eb821d9fb877a694c8188f39e06247f7996043e0c344732a79acf431"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\supplementary\\axial-l3-osseous-arch-display.10d",
+      "bytes": 210496,
+      "sha256": "829d4e29b3fbf2e7737962cde3d0de5dc2206a8636d3394945fd13210570451d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\supplementary\\coronal-pedicle-and-facet-registration.10d",
+      "bytes": 124736,
+      "sha256": "0d3e9cef4031937978369108790a321ab82c3b749587bda7cd1ebc18969a51e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\supplementary\\midsagittal-five-disc-registration.10d",
+      "bytes": 222400,
+      "sha256": "728e905eed37f893c5780628f546e3c35ef19a9c65871a28aca11de8070b0b82"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\element.q42",
+      "bytes": 9728,
+      "sha256": "f3a74bd571ae5a69e7ce2478138dd70fb5e87eb1e1233e54e677db7468279f9c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2.q42",
+      "bytes": 9728,
+      "sha256": "41895486d7e65c85a41e5863fc26f7929ec49d2f5709d03c833f02de3b7e4daf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\controls\\midsagittal-l1-l5-vertebrae-and-discs.json",
+      "bytes": 1368,
+      "sha256": "f4f684689bb1c02db8793054a42aa0fe067bc4709a548d48dc628943b08ec0f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6\\canonical\\strict\\export\\controls\\coronal-l1-l5-pedicles-and-facets.json",
+      "bytes": 1034,
+      "sha256": "8183c228d41b6b73cdcccb80095154c8865681bf9299a91c7918a1e85ca69072"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

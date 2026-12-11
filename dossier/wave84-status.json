@@ -1,0 +1,9 @@
+{
+  "job": "AX-LUMBAR",
+  "assetId": "urn:qualia:anatomy:medical-atlas:lumbar:adult-reference:female-complete-l1-to-l5-lumbar-vertebrae-chamfered-pedicles-mamillary-facets-and-l1-s1-intervertebral-discs-skl2:r6",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Female-reference L1\u2013L5 lumbar vertebrae, paired mamillary and accessory relief, four bilateral modeled zygapophyseal articulations, five endplate-fitted intact lumbar discs through L5\u2013S1, a measured continuous vertebral canal and bilateral L2\u2013L3 foraminal egress.",
+  "openScope": "Reference teaching anatomy with a short S1 support fragment, fixed neutral lumbar lordosis and bounded passive engineering orientation. Articular clearance and disc fits are modeled and measured in the native geometry. The primary keeps nucleus pulposus tissue solid. The bilateral exits remain patent laterally. Native paired transverse cuts join the exact cortical, disc and posterior capsular boundaries at finite modeled contact patches. Clinical, patient-specific, disease and external-validation holds apply.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave77\\ax-lumbar-l1-l5-complete-r6"
+}
